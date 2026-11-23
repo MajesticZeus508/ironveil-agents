@@ -1,5 +1,24 @@
 # AMS staging inventory and local preservation
 
+## Dev checkpoint — 2026-11-22 UTC
+
+The staging inventory below retains its own dates. Dev profile `scalegov-dev`,
+tenant `69dfa4b844ff488d98b2674f`, is separately verified:
+
+| IronVeil agent | Dev ID | Active/latest | Source bundle |
+|---|---|---|---|
+| Investigation — Start Here | `7f244b84-ff27-43b0-a629-99a76791373a` | 0.1.32 | `a3b5ed91-890d-4feb-9d18-c04ba683ce7f` |
+| Historical Enrichment | `e8dc7ffc-c6d5-4920-9c12-a25e797835d8` | 0.1.6 | `ac7f2558-6581-408b-86e0-bf5f9fb1be55` |
+| Recommendations | `2cf86942-3a14-40e4-95e5-4a90e752b259` | 0.1.10 | `2b34dedb-4ea4-42a2-8fdd-4e4589581013` |
+
+Nov 21 exact-version reads confirmed explicit SGP v8 revision 1/digest on all
+three. Nov 22 recheck confirmed these versions and a fresh automatic chain with
+five confirmed exports; see [verification](triage_agent/DEV_RECHECK_2026_11_22.md).
+The entry fix is in editable source; the staging source/snapshots remain unchanged.
+Source IDs and local code do not constitute fresh binary-safe bundle recovery.
+The builder improvement is retained in `triage_agent/BUILDER_PUBLISH_EXTERNAL_ACCESS.patch`;
+upstream merge/host-app release remains outstanding.
+
 ## Scope and completeness
 
 Read-only live inventory: **scalegov-staging / platform**,

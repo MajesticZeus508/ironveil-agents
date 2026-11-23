@@ -26,6 +26,14 @@ The agent does **not** establish compromise or take response actions.
 
 ## Current release
 
+**Dev, verified 2026-11-22 UTC:** entry **0.1.32**, Enrichment **0.1.6**,
+Recommendations **0.1.10**, active/latest in tenant `69dfa4b844ff488d98b2674f`.
+Typed-state stage access is fixed; one fresh automatic synthetic LUX API replay
+completed both structured handoffs, 1/1 analysis and five confirmed exports.
+Explicit SGP v8 retained; AWS history unconfigured, application partial.
+[Latest check](DEV_RECHECK_2026_11_22.md) · [Release/settings](DEV_HANDOFF_RELEASE_0_1_32.md).
+Editable source is this Dev release; the retained staging table below is historical.
+
 **2026-11-18 checkpoint:** staging **Triage 0.1.30 / Enrichment 0.1.5 /
 Reporting 0.1.9**, active/latest. Both structured handoffs and 1/1 incident
 analysis completed. All three agents report `missing_sgp_configuration` with

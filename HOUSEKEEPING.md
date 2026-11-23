@@ -1,6 +1,24 @@
 # Documentation cleanup record
 
-## Current documentation pass — 2026-11-18
+## Current handoff — 2026-11-22
+
+- Reconciled README, runbook, workflow, inventory, evaluation and documentation
+  map with Dev 0.1.32 / 0.1.6 / 0.1.10 and the Nov 21/22 acceptance evidence.
+- Preserved the typed-message state fix, three regression tests, single-submit
+  release/acceptance helpers and exact release/acceptance JSON evidence.
+- Retained the tested Slingshot publisher improvement as an applyable patch with
+  its upstream base revision; it is not represented as merged or installed.
+- Kept original Nov 19 failure/receipt ledgers and Nov 18 staging source/config
+  checkpoint. No hosted runs, publications or platform changes for housekeeping.
+- Existing untracked `icons/`, `lux/`, `projects/` and `.agents/` are separate
+  user work and remain outside the implementation/evidence commit.
+
+Validation: **63 Markdown documents checked, zero link/fence errors**; staged
+whitespace check passed. Reviewed all 19 intended files, parsed both JSON records,
+checked Python syntax and checked for populated credential/environment fields.
+No hosted inference, publish, file write retry or staging recheck for this pass.
+
+## Historical documentation pass — 2026-11-18
 
 - Updated root README, operator runbook, evaluation and source inventory to the
   verified 0.1.30 / 0.1.5 / 0.1.9 checkpoint and exact source IDs.

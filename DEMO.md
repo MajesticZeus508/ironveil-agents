@@ -13,7 +13,32 @@ release or changes to IDs, source bundles, discovery metadata or behavior.
 Former names in historical evidence are Network Investigation Demo,
 Historical Enrichment POC and Recommendation Agent POC, respectively.
 
-Release/hosted checkpoint **2026-11-18 UTC**; no new invocation for this documentation pass.
+## Dev operation — verified 2026-11-22 UTC
+
+Profile **scalegov-dev**, tenant **69dfa4b844ff488d98b2674f**. Use the existing
+**IronVeil Investigation — Start Here** entry agent
+`7f244b84-ff27-43b0-a629-99a76791373a`, version **0.1.32**. Supporting Dev agents:
+Enrichment `e8dc7ffc-c6d5-4920-9c12-a25e797835d8` **0.1.6** and Recommendations
+`2cf86942-3a14-40e4-95e5-4a90e752b259` **0.1.10**. All active/latest at recheck.
+
+One fresh LUX-form API test completed both automatic handoffs, 1/1 analysis and
+five exports. Use the [exact API form](triage_agent/WORKFLOW.md#entry-input) with
+one approved synthetic finding; `triage_agent/DEV_LUX_INPUT_2026_11_18.json` is
+the complete reviewed graph input. The AMS invoke body wraps it once under `input`.
+Use a fresh thread and retain returned IDs; observe with GETs, never resubmit to
+poll. File uploads remain supported, but this checkpoint did not retest the
+browser upload/render/download path or configure a live Events rule.
+
+Keep explicit `platform-sgp-runtime-http-v8` on future releases, existing names,
+routes, metadata and LiteLLM injection. The publisher enhancement used for this
+release is a local patch, not an installed/upstream Slingshot release. AWS history
+is still unconfigured, output partial, human review required, no actions executed.
+[Latest evidence](triage_agent/DEV_RECHECK_2026_11_22.md) ·
+[Release/settings and original raw-byte acceptance](triage_agent/DEV_HANDOFF_RELEASE_0_1_32.md).
+
+## Retained staging operation — 2026-11-18 checkpoint
+
+Release/hosted checkpoint **2026-11-18 UTC**; not retested by the Dev work.
 ScaleGov staging / `platform`
 (`6a1099f9e1ca37ee1216d8c3`). Deployment state is a checkpoint, not a guarantee.
 

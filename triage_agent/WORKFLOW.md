@@ -1,9 +1,17 @@
 # Current IronVeil workflow and handoffs
 
-**Dev checkpoint (2026-11-19):** Triage **0.1.31**, Enrichment **0.1.6**,
+**Dev checkpoint (2026-11-22 UTC):** entry **0.1.32** fixes typed-state handoff
+retrieval. One automatic synthetic replay through Enrichment 0.1.6 and
+Recommendations 0.1.10 completed all five stages, both structured receipts,
+1/1 analysis and five confirmed exports. Nov 22 verified metadata for all files
+and Recommendation Markdown readback; Nov 21 additionally checked raw bytes/hashes. SGP v8 retained;
+AWS history remains unconfigured, application partial. Staging unchanged.
+[Latest recheck](DEV_RECHECK_2026_11_22.md) · [Release/acceptance](DEV_HANDOFF_RELEASE_0_1_32.md).
+
+**Earlier Dev checkpoint (2026-11-19):** Triage **0.1.31**, Enrichment **0.1.6**,
 Recommendations **0.1.10**, all published and active/latest. Explicit SGP v8
 policy attachment enabled confirmed exports: one Triage file plus four files
-from separately invoked file-mode receivers. The automatic Dev LUX chain stops
+from separately invoked file-mode receivers. At that checkpoint the automatic Dev LUX chain stopped
 at `submit_enrichment` with `structured_handoff_unavailable`; do not equate direct
 receiver success with repaired orchestration. See [Dev release](DEV_SGP_V8_RELEASE_2026_11_19.md)
 and [downstream evidence](DEV_DOWNSTREAM_WRITES_2026_11_19.md). Staging checkpoint

@@ -254,7 +254,9 @@ def make_stage_tools(workdir):
         import demo
 
     def state(runtime):
-        return runtime.state if isinstance(runtime.state, dict) else runtime.state.model_dump()
+        # AgentState.get() preserves typed messages; model_dump() turns them into
+        # dictionaries that current_results() cannot inspect as ToolMessages.
+        return runtime.state
 
     async def execute(name, runtime):
         started = time.monotonic()

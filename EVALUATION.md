@@ -1,6 +1,25 @@
-# Staging test and evaluation summary
+# Dev and staging test and evaluation summary
 
-## Executive result
+## Latest Dev functional checks — 2026-11-21/22 UTC
+
+Entry **0.1.32** → Enrichment **0.1.6** → Recommendations **0.1.10**.
+The typed-state fix preserves message objects rather than recursively dumping
+Pydantic state. New stage-tool regressions failed before the fix and passed after.
+Full Triage offline suite: **94 passed, zero skips**, outbound connections blocked.
+Separate Slingshot publisher patch: **455 passed** (405 client/plugin, 50 adjacent).
+These are recorded checks, not rerun by the Nov 22 documentation cleanup.
+
+Nov 21 automatic synthetic API replay: five stages, both structured receipts,
+1/1 analysis and all five exports confirmed with raw-byte readback/hash checks.
+Nov 22 fresh replay: same functional result in **53.055s**, metadata GET 200 for
+all five files, Recommendation Markdown content GET 200; no independent raw-byte
+rehash that day. Both are one-incident checks, not the seven-incident reliability
+benchmark below. No submission/write retries. AWS history remains unconfigured,
+application partial; no actions. Staging/production and browser UI not retested.
+[Release](triage_agent/DEV_HANDOFF_RELEASE_0_1_32.md) ·
+[Latest recheck](triage_agent/DEV_RECHECK_2026_11_22.md).
+
+## Retained staging executive result — 2026-11-18
 
 Latest releases: entry **0.1.30**, Enrichment **0.1.5**, Recommendation/Reporting
 **0.1.9** (staging/platform, 2026-11-18). Both structured handoffs work without

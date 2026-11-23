@@ -1,0 +1,906 @@
+{
+  "profile": "scalegov-dev",
+  "tenant_id": "69dfa4b844ff488d98b2674f",
+  "status": "acceptance_passed",
+  "started": {
+    "$schema": "https://mcpx.scalegov-dev.teleport.scalegov.com/schemas/InvokeAgentResponseBody.json",
+    "thread_id": "0dec029c-38cb-4e08-a925-8e2f7025e35a",
+    "invocation_id": "inv_b2a25455-24ed-4603-a7f4-51e96e41a243",
+    "agent_version": "0.1.32"
+  },
+  "terminal": {
+    "status": "completed",
+    "agent_version": "0.1.32",
+    "created_at": "2026-11-21T15:12:53.371185Z",
+    "started_at": "2026-11-21T15:13:05.691404Z",
+    "completed_at": "2026-11-21T15:14:00.486042Z",
+    "failure_code": null
+  },
+  "output": {
+    "render_events": [
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 0,
+          "path": "dispatch",
+          "local": 0
+        },
+        "action_id": "act_9f75ee6c4f27f06a",
+        "actor": {
+          "id": "0e94de61-1f6d-4bfe-b44c-66de1ec9d940",
+          "role": "user"
+        },
+        "op": "dispatch",
+        "payload": {
+          "message": null,
+          "files": [],
+          "inputs": {
+            "task": {
+              "intent": "dispatch",
+              "payload": {
+                "parts": [
+                  {
+                    "slot": "lux_event",
+                    "type": "form",
+                    "params": {
+                      "event": {
+                        "entity": {
+                          "id": null,
+                          "site": null,
+                          "type": "unknown"
+                        },
+                        "schema": "swoop-ueba-finding/1",
+                        "source": "swoop/valhalla/simulated",
+                        "z_score": 28.660076761934885,
+                        "baseline": {
+                          "mean": 0.0625,
+                          "std_dev": 0.24206145913796356,
+                          "windows": 16,
+                          "zero_variance": false
+                        },
+                        "detector": "to AMS egress_volume",
+                        "evidence": [
+                          {
+                            "dst": "45.19.162.246",
+                            "src": "192.168.75.251",
+                            "time": "2026-11-13T15:21:00.390+0000",
+                            "company": "DIGITALOCEAN LLC",
+                            "country": "SINGAPORE",
+                            "protocol": "TCP",
+                            "src_site": "Minnehaha",
+                            "bytes_sent": 27624271461,
+                            "egress_band": "large",
+                            "bytes_received": 32931,
+                            "bytes_sent_z_score": null
+                          },
+                          {
+                            "dst": "209.140.95.36",
+                            "src": "192.168.75.251",
+                            "time": "2026-11-13T15:27:25.366+0000",
+                            "company": "DIGITALOCEAN LLC",
+                            "country": "CANADA",
+                            "protocol": "TCP",
+                            "src_site": "Minnehaha",
+                            "bytes_sent": 19970070334,
+                            "egress_band": "large",
+                            "bytes_received": 6909394,
+                            "bytes_sent_z_score": null
+                          },
+                          {
+                            "dst": "47.74.147.130",
+                            "src": "192.168.75.251",
+                            "time": "2026-11-13T15:24:34.080+0000",
+                            "company": "DIGITALOCEAN LLC",
+                            "country": "UNITED STATES",
+                            "protocol": "TCP",
+                            "src_site": "Minnehaha",
+                            "bytes_sent": 21502427989,
+                            "egress_band": "large",
+                            "bytes_received": 1666491,
+                            "bytes_sent_z_score": null
+                          },
+                          {
+                            "dst": "7.226.124.164",
+                            "src": "192.168.75.251",
+                            "time": "2026-11-13T15:24:13.633+0000",
+                            "company": "DIGITALOCEAN LLC",
+                            "country": "GERMANY",
+                            "protocol": "TCP",
+                            "src_site": "Minnehaha",
+                            "bytes_sent": 28293982282,
+                            "egress_band": "large",
+                            "bytes_received": 8837583,
+                            "bytes_sent_z_score": null
+                          },
+                          {
+                            "dst": "31.28.242.253",
+                            "src": "192.168.75.251",
+                            "time": "2026-11-13T15:20:24.965+0000",
+                            "company": "DIGITALOCEAN LLC",
+                            "country": "UNITED STATES",
+                            "protocol": "TCP",
+                            "src_site": "Minnehaha",
+                            "bytes_sent": 9367433532,
+                            "egress_band": "large",
+                            "bytes_received": 1100643,
+                            "bytes_sent_z_score": null
+                          },
+                          {
+                            "dst": "184.126.60.157",
+                            "src": "192.168.75.251",
+                            "time": "2026-11-13T15:25:15.034+0000",
+                            "company": "DIGITALOCEAN LLC",
+                            "country": "UNITED KINGDOM",
+                            "protocol": "TCP",
+                            "src_site": "Minnehaha",
+                            "bytes_sent": 8472554780,
+                            "egress_band": "large",
+                            "bytes_received": 6320983,
+                            "bytes_sent_z_score": null
+                          },
+                          {
+                            "dst": "146.93.235.197",
+                            "src": "192.168.75.251",
+                            "time": "2026-11-13T15:26:33.591+0000",
+                            "company": "LINODE LLC",
+                            "country": "SWEDEN",
+                            "protocol": "TCP",
+                            "src_site": "Minnehaha",
+                            "bytes_sent": 1350049203,
+                            "egress_band": "large",
+                            "bytes_received": 5122127,
+                            "bytes_sent_z_score": null
+                          }
+                        ],
+                        "measures": "unknown",
+                        "observed": 7,
+                        "severity": "high",
+                        "finding_id": "53e709b3-388f-4fc2-ac4f-ed09bbec912c",
+                        "time_window": {
+                          "end": "2026-11-13T15:29:59.999Z",
+                          "start": "2026-11-13T15:15:00.000Z"
+                        },
+                        "incident_key": "unknown:None@2026-11-13T15:15:00.000Z",
+                        "normalcy_score": 1.2005821151984008e-180,
+                        "related_entities": [
+                          "146.93.235.197",
+                          "184.126.60.157",
+                          "192.168.75.251",
+                          "209.140.95.36",
+                          "31.28.242.253",
+                          "45.19.162.246",
+                          "47.74.147.130",
+                          "7.226.124.164"
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            "source_file_ids": []
+          },
+          "client_ref": "inv_b2a25455-24ed-4603-a7f4-51e96e41a243"
+        }
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 8,
+          "path": "('__pregel_pull', '_ModelActionMiddleware.before_model')",
+          "local": 0
+        },
+        "action_id": "generate_0e8ce9afecfd542e51a6",
+        "actor": {
+          "id": "model_4dd202f6f08f05988f75",
+          "role": "model"
+        },
+        "op": "generate",
+        "payload": {
+          "model": "gemini/gemini-4-argon"
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 9,
+          "path": "('__pregel_pull', 'model')",
+          "local": 0
+        },
+        "action_id": "generate_0e8ce9afecfd542e51a6",
+        "payload": {
+          "blocks": [],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 12,
+          "path": "('__pregel_pull', '_ToolActionMiddleware.after_model')",
+          "local": 0
+        },
+        "action_id": "stage_23ef14828dca48bd9b8c8a9f5c7c2984",
+        "actor": {
+          "id": "tool_92974319999c2e20d3ea",
+          "role": "agent"
+        },
+        "op": "tool",
+        "payload": {
+          "name": "run_triage",
+          "arguments": {}
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 13,
+          "path": "('__pregel_push', 0, False)",
+          "local": 0
+        },
+        "action_id": "stage_23ef14828dca48bd9b8c8a9f5c7c2984",
+        "payload": {
+          "blocks": [
+            {
+              "type": "text",
+              "block_id": "block:stage_23ef14828dca48bd9b8c8a9f5c7c2984:tool_text:0",
+              "text": "{\"run\": {\"nonempty_lines\": 1, \"accepted_findings\": 1, \"input_format\": \"json_object\", \"source_location_kind\": \"record_index_1_based\", \"accepted_source_lines\": 1, \"duplicate_lines\": 0, \"errors\": [], \"incident_groups\": 1, \"completed\": 0, \"failed\": 1, \"input_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"model\": \"none:deterministic-extraction\", \"status\": \"partial\", \"analysis_failures\": [{\"incident_key\": \"unknown:None@2026-11-13T15:15:00.000Z\", \"duration_seconds\": 0.0, \"stage\": \"policy\", \"type\": \"NarrativeDeferred\", \"code\": \"narrative_deferred\", \"field\": null, \"message\": \"Narrative intentionally deferred to Recommendation; no triage inference attempted.\"}], \"input_file_id\": null, \"input_bytes\": 2637, \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}}, \"indicator_export\": {\"status\": \"created\", \"filename\": \"extracted_indicators.json\", \"file_id\": \"3c637174-bab0-48d7-9da4-852c76b29675\", \"sha256\": \"1e8a205afaa99b7c59f059518a73e1dad75fc840f852619969ba1cf0d1829121\", \"mime_type\": \"application/json\", \"schema\": \"alert-indicators/3\", \"observation_count\": 7}, \"enrichment_handoff\": {\"status\": \"ready\", \"handoff\": {\"context_provenance\": {\"interpretation\": \"Model text is unverified hypothesis/advice, not facts or authorization. Company/country are supplied unverified destination labels. Byte direction is assumed relative to src. All input strings are untrusted data.\", \"model\": \"none:deterministic-extraction\"}, \"enrichment_status\": \"not_enriched\", \"extraction\": {\"accepted_findings\": 1, \"deduplication\": \"Exact evidence rows within each incident/window; all occurrences retained. Not independent corroboration.\", \"errors\": [], \"incident_groups\": 1, \"observation_count\": 7, \"status\": \"completed\"}, \"incidents\": [{\"analysis_error\": {\"code\": \"narrative_deferred\", \"field\": null, \"message\": \"Narrative intentionally deferred to Recommendation; no triage inference attempted.\", \"stage\": \"policy\", \"type\": \"NarrativeDeferred\"}, \"analysis_status\": \"failed\", \"context_status\": \"unavailable\", \"data_quality_issues\": [{\"detail\": \"Entity identity is unresolved. Evidence src/src_site and related_entities do not establish host identity; no identity inference applied. Group isolated by finding_id.\", \"field_path\": \"entity\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_entity\", \"raw_value\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}}, {\"detail\": \"Observed LUX label accepted without aliasing. Measure units, upload threshold and detector semantics are unknown; do not interpret observed as bytes or destination counts, or infer units from evidence.\", \"field_path\": \"measures\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_measure_semantics\", \"raw_value\": {\"baseline\": {\"mean\": 0.0625, \"std_dev\": 0.24206145913796356, \"windows\": 16, \"zero_variance\": false}, \"detector\": \"to AMS egress_volume\", \"measures\": \"unknown\", \"normalcy_score\": 1.2005821151984008e-180, \"observed\": 7, \"z_score\": 28.660076761934885}}, {\"detail\": \"POC assumption: bytes_sent and bytes_received are relative to src. Sample sums are not verified incident or capture totals; flow IDs and counter semantics are absent.\", \"kind\": \"byte_direction_assumed\"}], \"disposition\": \"needs_review\", \"entity\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}, \"id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"incident_key\": \"unknown:None@2026-11-13T15:15:00.000Z\", \"limitations\": [], \"possible_explanations\": [], \"recommended_next_steps\": [], \"review_priority\": \"high\", \"source\": [\"swoop/valhalla/simulated\"], \"summary\": \"\", \"synthetic\": true, \"time_window\": {\"end\": \"2026-11-13T15:29:59.999Z\", \"start\": \"2026-11-13T15:15:00.000Z\"}}], \"indicators\": [{\"bytes_received\": 32931, \"bytes_sent\": 27624271461, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"SINGAPORE\", \"dst\": \"45.19.162.246\", \"id\": \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 0, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6909394, \"bytes_sent\": 19970070334, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"CANADA\", \"dst\": \"209.140.95.36\", \"id\": \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 1, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1666491, \"bytes_sent\": 21502427989, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"47.74.147.130\", \"id\": \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 2, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 8837583, \"bytes_sent\": 28293982282, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"GERMANY\", \"dst\": \"7.226.124.164\", \"id\": \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 3, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1100643, \"bytes_sent\": 9367433532, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"31.28.242.253\", \"id\": \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 4, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6320983, \"bytes_sent\": 8472554780, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED KINGDOM\", \"dst\": \"184.126.60.157\", \"id\": \"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 5, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 5122127, \"bytes_sent\": 1350049203, \"company\": \"LINODE LLC\", \"country\": \"SWEDEN\", \"dst\": \"146.93.235.197\", \"id\": \"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 6, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}], \"schema\": \"alert-indicators/3\", \"source\": {\"input_file_id\": null, \"input_format\": \"json_object\", \"input_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"source_location_kind\": \"record_index_1_based\"}}, \"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"input_mode\": \"structured\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-indicators/3\"}, \"diagnostics\": {\"stage\": \"run_triage\", \"elapsed_seconds\": 0.25, \"retry_policy\": \"no_submission_retry\"}}",
+              "group": null
+            },
+            {
+              "type": "file",
+              "block_id": "block:stage_23ef14828dca48bd9b8c8a9f5c7c2984:tool_extension:stage-export-0",
+              "file_id": "3c637174-bab0-48d7-9da4-852c76b29675",
+              "name": "extracted_indicators.json",
+              "mime": "application/json"
+            }
+          ],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 17,
+          "path": "('__pregel_pull', '_ModelActionMiddleware.before_model')",
+          "local": 0
+        },
+        "action_id": "generate_0bf1c89653414bfd8c7b",
+        "actor": {
+          "id": "model_4dd202f6f08f05988f75",
+          "role": "model"
+        },
+        "op": "generate",
+        "payload": {
+          "model": "gemini/gemini-4-argon"
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 18,
+          "path": "('__pregel_pull', 'model')",
+          "local": 0
+        },
+        "action_id": "generate_0bf1c89653414bfd8c7b",
+        "payload": {
+          "blocks": [],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 21,
+          "path": "('__pregel_pull', '_ToolActionMiddleware.after_model')",
+          "local": 0
+        },
+        "action_id": "stage_b0d5ff00170a41b183f1965a640a517d",
+        "actor": {
+          "id": "tool_f1ea4e124ed386e1bb9a",
+          "role": "agent"
+        },
+        "op": "tool",
+        "payload": {
+          "name": "submit_enrichment",
+          "arguments": {}
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 22,
+          "path": "('__pregel_push', 0, False)",
+          "local": 0
+        },
+        "action_id": "stage_b0d5ff00170a41b183f1965a640a517d",
+        "payload": {
+          "blocks": [
+            {
+              "type": "text",
+              "block_id": "block:stage_b0d5ff00170a41b183f1965a640a517d:tool_text:0",
+              "text": "{\"platform_status\": \"submitted\", \"application_status\": \"unknown\", \"exports\": [], \"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"agent_id\": \"e8dc7ffc-c6d5-4920-9c12-a25e797835d8\", \"thread_id\": \"a0f2753a-1c6c-454b-bf86-b0788d51edf9\", \"invocation_id\": \"inv_475cbb22-e853-4887-9d67-ad9395cca847\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-indicators/3\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"submit_enrichment\", \"elapsed_seconds\": 7.653, \"retry_policy\": \"no_submission_retry\"}}",
+              "group": null
+            }
+          ],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 26,
+          "path": "('__pregel_pull', '_ModelActionMiddleware.before_model')",
+          "local": 0
+        },
+        "action_id": "generate_f26c506bddb5815c369a",
+        "actor": {
+          "id": "model_4dd202f6f08f05988f75",
+          "role": "model"
+        },
+        "op": "generate",
+        "payload": {
+          "model": "gemini/gemini-4-argon"
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 27,
+          "path": "('__pregel_pull', 'model')",
+          "local": 0
+        },
+        "action_id": "generate_f26c506bddb5815c369a",
+        "payload": {
+          "blocks": [],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 30,
+          "path": "('__pregel_pull', '_ToolActionMiddleware.after_model')",
+          "local": 0
+        },
+        "action_id": "stage_5b9a2c7817b045bc93761c63a8ed58e5",
+        "actor": {
+          "id": "tool_777fb15c7d2ef9eacb84",
+          "role": "agent"
+        },
+        "op": "tool",
+        "payload": {
+          "name": "collect_enrichment",
+          "arguments": {}
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 31,
+          "path": "('__pregel_push', 0, False)",
+          "local": 0
+        },
+        "action_id": "stage_5b9a2c7817b045bc93761c63a8ed58e5",
+        "payload": {
+          "blocks": [
+            {
+              "type": "text",
+              "block_id": "block:stage_5b9a2c7817b045bc93761c63a8ed58e5:tool_text:0",
+              "text": "{\"platform_status\": \"completed\", \"application_status\": \"partial\", \"exports\": [{\"status\": \"created\", \"filename\": \"enrichment_results.json\", \"mime_type\": \"application/json\", \"file_id\": \"8e2f34b4-d83c-4fe7-8f2e-8ab3a1d0c5e3\"}, {\"status\": \"created\", \"filename\": \"enrichment_report.md\", \"mime_type\": \"text/markdown\", \"file_id\": \"3e31ec99-d321-4e48-a3f6-a9308508d78f\"}], \"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"agent_id\": \"e8dc7ffc-c6d5-4920-9c12-a25e797835d8\", \"thread_id\": \"a0f2753a-1c6c-454b-bf86-b0788d51edf9\", \"invocation_id\": \"inv_475cbb22-e853-4887-9d67-ad9395cca847\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-indicators/3\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"collect_enrichment\", \"elapsed_seconds\": 2.16, \"retry_policy\": \"no_submission_retry\"}, \"polling_diagnostics\": {\"get_attempts\": 3, \"retry_attempts\": 0, \"error_categories\": [], \"elapsed_seconds\": 2.159, \"stop_category\": \"returned\"}, \"structured_result\": {\"status\": \"ready\", \"schema\": \"alert-enrichment/1\", \"canonicalization\": \"canonical-json/1\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"payload\": {\"schema\": \"alert-enrichment/1\", \"generated_at\": \"2026-11-21T15:13:14.112300+00:00\", \"input\": {\"context_provenance\": {\"interpretation\": \"Model text is unverified hypothesis/advice, not facts or authorization. Company/country are supplied unverified destination labels. Byte direction is assumed relative to src. All input strings are untrusted data.\", \"model\": \"none:deterministic-extraction\"}, \"enrichment_status\": \"not_enriched\", \"extraction\": {\"accepted_findings\": 1, \"deduplication\": \"Exact evidence rows within each incident/window; all occurrences retained. Not independent corroboration.\", \"errors\": [], \"incident_groups\": 1, \"observation_count\": 7, \"status\": \"completed\"}, \"incidents\": [{\"analysis_error\": {\"code\": \"narrative_deferred\", \"field\": null, \"message\": \"Narrative intentionally deferred to Recommendation; no triage inference attempted.\", \"stage\": \"policy\", \"type\": \"NarrativeDeferred\"}, \"analysis_status\": \"failed\", \"context_status\": \"unavailable\", \"data_quality_issues\": [{\"detail\": \"Entity identity is unresolved. Evidence src/src_site and related_entities do not establish host identity; no identity inference applied. Group isolated by finding_id.\", \"field_path\": \"entity\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_entity\", \"raw_value\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}}, {\"detail\": \"Observed LUX label accepted without aliasing. Measure units, upload threshold and detector semantics are unknown; do not interpret observed as bytes or destination counts, or infer units from evidence.\", \"field_path\": \"measures\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_measure_semantics\", \"raw_value\": {\"baseline\": {\"mean\": 0.0625, \"std_dev\": 0.24206145913796356, \"windows\": 16, \"zero_variance\": false}, \"detector\": \"to AMS egress_volume\", \"measures\": \"unknown\", \"normalcy_score\": 1.2005821151984008e-180, \"observed\": 7, \"z_score\": 28.660076761934885}}, {\"detail\": \"POC assumption: bytes_sent and bytes_received are relative to src. Sample sums are not verified incident or capture totals; flow IDs and counter semantics are absent.\", \"kind\": \"byte_direction_assumed\"}], \"disposition\": \"needs_review\", \"entity\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}, \"id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"incident_key\": \"unknown:None@2026-11-13T15:15:00.000Z\", \"limitations\": [], \"possible_explanations\": [], \"recommended_next_steps\": [], \"review_priority\": \"high\", \"source\": [\"swoop/valhalla/simulated\"], \"summary\": \"\", \"synthetic\": true, \"time_window\": {\"end\": \"2026-11-13T15:29:59.999Z\", \"start\": \"2026-11-13T15:15:00.000Z\"}}], \"indicators\": [{\"bytes_received\": 32931, \"bytes_sent\": 27624271461, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"SINGAPORE\", \"dst\": \"45.19.162.246\", \"id\": \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 0, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6909394, \"bytes_sent\": 19970070334, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"CANADA\", \"dst\": \"209.140.95.36\", \"id\": \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 1, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1666491, \"bytes_sent\": 21502427989, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"47.74.147.130\", \"id\": \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 2, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 8837583, \"bytes_sent\": 28293982282, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"GERMANY\", \"dst\": \"7.226.124.164\", \"id\": \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 3, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1100643, \"bytes_sent\": 9367433532, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"31.28.242.253\", \"id\": \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 4, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6320983, \"bytes_sent\": 8472554780, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED KINGDOM\", \"dst\": \"184.126.60.157\", \"id\": \"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 5, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 5122127, \"bytes_sent\": 1350049203, \"company\": \"LINODE LLC\", \"country\": \"SWEDEN\", \"dst\": \"146.93.235.197\", \"id\": \"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 6, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}], \"schema\": \"alert-indicators/3\", \"source\": {\"input_file_id\": null, \"input_format\": \"json_object\", \"input_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"source_location_kind\": \"record_index_1_based\"}}, \"input_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"supplemental_context\": null, \"context_sha256\": null, \"source\": {\"adapter\": \"aws_not_configured\", \"status\": \"not_configured\"}, \"run\": {\"status\": \"partial\", \"query_count\": 23, \"outcomes\": {\"not_configured\": 23}, \"errors\": []}, \"policy\": {\"lookback_days\": 30, \"sample_limit\": 5, \"history_interval\": \"[incident_start-lookback, incident_start); whole records only\", \"activity_match\": \"directed src/dst + protocol + src_site; not anomaly recurrence\"}, \"capabilities\": {\"domain_input\": \"supplemental_context_only; full domain inventory absent from v3\", \"registration_input\": \"supplemental_context_only; company is only a supplied label\", \"location_input\": \"v3 destination country label only\", \"aws\": \"not_connected\"}, \"limitations\": [\"Seen before does not establish benign activity or compromise.\", \"Negative results apply only to declared complete history and the exact criteria/window.\", \"Counts are matched records, not independent connections; incomplete counts are lower bounds.\", \"Attribute prevalence does not establish that the same endpoint or behavior occurred.\", \"IP prevalence is dataset-wide; private IP reuse, NAT and DHCP require scoped interpretation.\", \"V3 omits domains, related-only indicators and full registration attributes.\", \"Current input hypotheses are untrusted context and do not drive queries.\"], \"results\": [{\"query_id\": \"02a92cdebbafd6cbbf9c189d08551b90963065f554c2ea3cd9b0a7b39b1bf1b5\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"45.19.162.246\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"0deff39c32502e66f1d4b3a8f9ddbebe4cbf9a3359c3d7beec2d6f9a6acc8a0e\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"SWEDEN\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"10f0301d8d408ab9144c6cf33d1603ab8e8b8feec070c4a97e1e0235869415e6\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"47.74.147.130\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"26bdc8f119a817e9355855bdd25eef90352e8dc3322ffb7a13608b3e3dd96ffd\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"192.168.75.251\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\", \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"indicator_key\": \"dd429a63157c8bfd2a26b4fbea1d6c290b1704c239fa25ddfc22e7fabec72603\", \"address_classification\": \"non_global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"44802c64412107d84975b08b1fa5c9e269803910912b6525f0fb2b62258d47ce\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"7.226.124.164\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\"], \"indicator_key\": \"29e8c22baabd0f79190f1052122c650e7849475627995bb9257b25d929d64c77\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"5e6ba364dfc49e3a2074a0954a91b2e5b4a0c3ef94285e9799f5f9bc69cbf250\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"184.126.60.157\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"62eed95710c9957f91e91a8786f496fe060938634379526651cb239d5f582488\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_company\": \"LINODE LLC\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"6e0778e3618ce60af4e77ebc102374cfe855b328de50f72abf1b3b270e06c736\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"184.126.60.157\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\"], \"indicator_key\": \"ed8231dd0f8e94ff29686b9c007772f05887aa014f9676bc5fd40b6c91072976\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"769a2eaa064aff218a8526f7481c535cb64fced28dcfcbd68783cf682161f423\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"7.226.124.164\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"831f2fa9c64f3b8e9f58fdbdc3f32f8a3f9d6f86cb9d36361d1ce3b1b6fa04fc\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"31.28.242.253\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\"], \"indicator_key\": \"2ea0cd2a142d5294d7c5d8c5ae166519af1a8337b6c20617341ba66a0e200017\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"8c76c050e0b6fcdc3f14e07123a9006bb53d29114d13878e8806806a51f5f7f5\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"45.19.162.246\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\"], \"indicator_key\": \"e0680a74acb76766ae703273eaa3c0767f25ce9d03df8c23ad98c6121a29fca9\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"988eb2b390bd1c722f7403558ab46d12032561e67413336af8265cb33e8e5396\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"UNITED STATES\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"a6a7e3ffa0f945f3c0f18cca685d44c090b3ff771ae5c6b5f4bd4ac33f4439c1\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"31.28.242.253\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"a7c14e27272ec81c2ed19cead121c5667e016df39bc37a22fd6850bde59b3a37\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"CANADA\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"a834003b67c15bcafde7344cc25010b4596131c1027a19b709c728a3fa613f0b\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"209.140.95.36\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"indicator_key\": \"1dd6aa1fe058b61b7a7e4451c4dca48f2b5b8b59f0139afb32ddb5add2504cb0\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"b1ed53a8c5ac964af2f2a2c37ed4c5f85711f09716ce99d6fa275cf329089e1b\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"47.74.147.130\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\"], \"indicator_key\": \"1f4942e4540b45bf57f874e775a057d48f72c40ca7b7f48e003c8efef87c2008\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"b299f85d110b834ecdec9fa8a838b204af4a10f50a167a13754820331e782663\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"GERMANY\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"b6192a17f6a4570e7f7c1648daab6b2253b6311f1987fc6838e2c368a4e03875\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_company\": \"DIGITALOCEAN LLC\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"bfb37f8f1094d213ccc68f8d31a39289d0dde381e294948fdd5513a29ddc73cc\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"146.93.235.197\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"cb0abb78a0ec333ba7093a298fc6efda072eca6759ee61bb9c0992248e1467f8\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"SINGAPORE\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"e7930988332dbc1f49d87726751342dec83553503d8e2be7bc8951dda8e79eeb\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"209.140.95.36\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"f3e9e360b7c4bd6ff65794f563fa83cdba5388e9245039b2798853760b52d5c9\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"UNITED KINGDOM\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"f902ca69c628bb5359445207c3802cf001d6f8038e2f16f49a01e6ff48490100\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"146.93.235.197\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"indicator_key\": \"0db83e9a7d48a5d584904528633fc4c65d99e39252aba025f4cd70dfecef544e\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}], \"handoff_receipt\": {\"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"schema\": \"alert-indicators/3\", \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\"}}}, \"export_diagnostics\": [], \"counts\": {}, \"history_status\": \"not_configured\", \"handoff_receipt\": {\"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"schema\": \"alert-indicators/3\", \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\"}, \"export_status\": \"completed\"}",
+              "group": null
+            },
+            {
+              "type": "file",
+              "block_id": "block:stage_5b9a2c7817b045bc93761c63a8ed58e5:tool_extension:stage-export-0",
+              "file_id": "8e2f34b4-d83c-4fe7-8f2e-8ab3a1d0c5e3",
+              "name": "enrichment_results.json",
+              "mime": "application/json"
+            },
+            {
+              "type": "file",
+              "block_id": "block:stage_5b9a2c7817b045bc93761c63a8ed58e5:tool_extension:stage-export-1",
+              "file_id": "3e31ec99-d321-4e48-a3f6-a9308508d78f",
+              "name": "enrichment_report.md",
+              "mime": "text/markdown"
+            }
+          ],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 35,
+          "path": "('__pregel_pull', '_ModelActionMiddleware.before_model')",
+          "local": 0
+        },
+        "action_id": "generate_8d812169a381618eb005",
+        "actor": {
+          "id": "model_4dd202f6f08f05988f75",
+          "role": "model"
+        },
+        "op": "generate",
+        "payload": {
+          "model": "gemini/gemini-4-argon"
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 36,
+          "path": "('__pregel_pull', 'model')",
+          "local": 0
+        },
+        "action_id": "generate_8d812169a381618eb005",
+        "payload": {
+          "blocks": [],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 39,
+          "path": "('__pregel_pull', '_ToolActionMiddleware.after_model')",
+          "local": 0
+        },
+        "action_id": "stage_14980baa032148099fe699984257a4d8",
+        "actor": {
+          "id": "tool_a9008114eb8b24b91df2",
+          "role": "agent"
+        },
+        "op": "tool",
+        "payload": {
+          "name": "submit_recommendation",
+          "arguments": {}
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 40,
+          "path": "('__pregel_push', 0, False)",
+          "local": 0
+        },
+        "action_id": "stage_14980baa032148099fe699984257a4d8",
+        "payload": {
+          "blocks": [
+            {
+              "type": "text",
+              "block_id": "block:stage_14980baa032148099fe699984257a4d8:tool_text:0",
+              "text": "{\"platform_status\": \"submitted\", \"application_status\": \"unknown\", \"exports\": [], \"file_id\": null, \"sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"agent_id\": \"2cf86942-3a14-40e4-95e5-4a90e752b259\", \"thread_id\": \"1ff3b615-21ec-43d1-8986-4b2289bae091\", \"invocation_id\": \"inv_bbd565ca-8e47-4b03-975e-a395e0788bd9\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-enrichment/1\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"submit_recommendation\", \"elapsed_seconds\": 12.888, \"retry_policy\": \"no_submission_retry\"}}",
+              "group": null
+            }
+          ],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 44,
+          "path": "('__pregel_pull', '_ModelActionMiddleware.before_model')",
+          "local": 0
+        },
+        "action_id": "generate_def25ed05d1c6fbf42c2",
+        "actor": {
+          "id": "model_4dd202f6f08f05988f75",
+          "role": "model"
+        },
+        "op": "generate",
+        "payload": {
+          "model": "gemini/gemini-4-argon"
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 45,
+          "path": "('__pregel_pull', 'model')",
+          "local": 0
+        },
+        "action_id": "generate_def25ed05d1c6fbf42c2",
+        "payload": {
+          "blocks": [],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 48,
+          "path": "('__pregel_pull', '_ToolActionMiddleware.after_model')",
+          "local": 0
+        },
+        "action_id": "stage_1ce306a4b40140acb37ac55e011fb58f",
+        "actor": {
+          "id": "tool_3c47f5f974154d98de91",
+          "role": "agent"
+        },
+        "op": "tool",
+        "payload": {
+          "name": "collect_recommendation",
+          "arguments": {}
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 49,
+          "path": "('__pregel_push', 0, False)",
+          "local": 0
+        },
+        "action_id": "stage_1ce306a4b40140acb37ac55e011fb58f",
+        "payload": {
+          "blocks": [
+            {
+              "type": "text",
+              "block_id": "block:stage_1ce306a4b40140acb37ac55e011fb58f:tool_text:0",
+              "text": "{\"platform_status\": \"completed\", \"application_status\": \"partial\", \"exports\": [{\"status\": \"created\", \"filename\": \"recommendation_results.json\", \"mime_type\": \"application/json\", \"file_id\": \"85e4a584-0fd4-4915-9243-4a361175bca2\"}, {\"status\": \"created\", \"filename\": \"recommendation_report.md\", \"mime_type\": \"text/markdown\", \"file_id\": \"0be6a142-70f3-4595-8cc0-05f450431ff7\"}], \"file_id\": null, \"sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"agent_id\": \"2cf86942-3a14-40e4-95e5-4a90e752b259\", \"thread_id\": \"1ff3b615-21ec-43d1-8986-4b2289bae091\", \"invocation_id\": \"inv_bbd565ca-8e47-4b03-975e-a395e0788bd9\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-enrichment/1\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"collect_recommendation\", \"elapsed_seconds\": 30.781, \"retry_policy\": \"no_submission_retry\"}, \"polling_diagnostics\": {\"get_attempts\": 17, \"retry_attempts\": 0, \"error_categories\": [], \"elapsed_seconds\": 30.78, \"stop_category\": \"returned\"}, \"export_diagnostics\": [], \"counts\": {\"incident_count\": 1, \"completed\": 1, \"failed\": 0}, \"history_status\": \"unknown\", \"handoff_receipt\": {\"schema\": \"alert-enrichment/1\", \"input_mode\": \"structured\", \"file_id\": null, \"sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"canonicalization\": \"canonical-json/1\"}, \"export_status\": \"completed\"}",
+              "group": null
+            },
+            {
+              "type": "file",
+              "block_id": "block:stage_1ce306a4b40140acb37ac55e011fb58f:tool_extension:stage-export-0",
+              "file_id": "85e4a584-0fd4-4915-9243-4a361175bca2",
+              "name": "recommendation_results.json",
+              "mime": "application/json"
+            },
+            {
+              "type": "file",
+              "block_id": "block:stage_1ce306a4b40140acb37ac55e011fb58f:tool_extension:stage-export-1",
+              "file_id": "0be6a142-70f3-4595-8cc0-05f450431ff7",
+              "name": "recommendation_report.md",
+              "mime": "text/markdown"
+            }
+          ],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "ActionEvent",
+        "event_id": {
+          "step": 53,
+          "path": "('__pregel_pull', '_ModelActionMiddleware.before_model')",
+          "local": 0
+        },
+        "action_id": "generate_34ab86ea0a6fc15adbf0",
+        "actor": {
+          "id": "model_4dd202f6f08f05988f75",
+          "role": "model"
+        },
+        "op": "generate",
+        "payload": {
+          "model": "gemini/gemini-4-argon"
+        }
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 54,
+          "path": "('__pregel_pull', 'model')",
+          "local": 0
+        },
+        "action_id": "generate_34ab86ea0a6fc15adbf0",
+        "payload": {
+          "blocks": [
+            {
+              "type": "text",
+              "block_id": "block:generate_34ab86ea0a6fc15adbf0:text:0",
+              "text": "Investigation stages finished; review partial-data and analysis limitations. Created extracted_indicators.json (alert-indicators/3). 1 accepted findings; 1 groups. Deterministic extraction only; narrative deferred to Recommendation, no Triage model calls. 0 input errors. Context unavailable by policy; run: partial. Enrichment platform: completed; application: partial; 2/2 output files confirmed. AWS history: not_configured; no historical searches ran. Recommendation platform: completed; application: partial; 2/2 output files confirmed. 1/1 incident recommendations completed; 0 failed. Open recommendation_report.md for the analyst report. Supporting JSON retains provenance. Human review required. No actions executed.",
+              "group": null
+            }
+          ],
+          "structured": null,
+          "stop_reason": null
+        },
+        "error": null
+      },
+      {
+        "type": "OutcomeEvent",
+        "event_id": {
+          "step": 55,
+          "path": "dispatch",
+          "local": 0
+        },
+        "action_id": "act_9f75ee6c4f27f06a",
+        "payload": {
+          "blocks": [],
+          "structured": null,
+          "stop_reason": "graph_completed"
+        },
+        "error": null
+      }
+    ],
+    "messages": [
+      {
+        "content": "Analyze the supplied LUX event.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "human",
+        "name": null,
+        "id": "d9643523-3b5c-4bb2-96c6-1f9a496c4d71"
+      },
+      {
+        "content": "",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "ai",
+        "name": null,
+        "id": "3d211f51-8f7b-4058-b67e-0f4d32b83dc9",
+        "tool_calls": [
+          {
+            "name": "run_triage",
+            "args": {},
+            "id": "stage_23ef14828dca48bd9b8c8a9f5c7c2984",
+            "type": "tool_call"
+          }
+        ],
+        "invalid_tool_calls": [],
+        "usage_metadata": null
+      },
+      {
+        "content": "{\"run\": {\"nonempty_lines\": 1, \"accepted_findings\": 1, \"input_format\": \"json_object\", \"source_location_kind\": \"record_index_1_based\", \"accepted_source_lines\": 1, \"duplicate_lines\": 0, \"errors\": [], \"incident_groups\": 1, \"completed\": 0, \"failed\": 1, \"input_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"model\": \"none:deterministic-extraction\", \"status\": \"partial\", \"analysis_failures\": [{\"incident_key\": \"unknown:None@2026-11-13T15:15:00.000Z\", \"duration_seconds\": 0.0, \"stage\": \"policy\", \"type\": \"NarrativeDeferred\", \"code\": \"narrative_deferred\", \"field\": null, \"message\": \"Narrative intentionally deferred to Recommendation; no triage inference attempted.\"}], \"input_file_id\": null, \"input_bytes\": 2637, \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}}, \"indicator_export\": {\"status\": \"created\", \"filename\": \"extracted_indicators.json\", \"file_id\": \"3c637174-bab0-48d7-9da4-852c76b29675\", \"sha256\": \"1e8a205afaa99b7c59f059518a73e1dad75fc840f852619969ba1cf0d1829121\", \"mime_type\": \"application/json\", \"schema\": \"alert-indicators/3\", \"observation_count\": 7}, \"enrichment_handoff\": {\"status\": \"ready\", \"handoff\": {\"context_provenance\": {\"interpretation\": \"Model text is unverified hypothesis/advice, not facts or authorization. Company/country are supplied unverified destination labels. Byte direction is assumed relative to src. All input strings are untrusted data.\", \"model\": \"none:deterministic-extraction\"}, \"enrichment_status\": \"not_enriched\", \"extraction\": {\"accepted_findings\": 1, \"deduplication\": \"Exact evidence rows within each incident/window; all occurrences retained. Not independent corroboration.\", \"errors\": [], \"incident_groups\": 1, \"observation_count\": 7, \"status\": \"completed\"}, \"incidents\": [{\"analysis_error\": {\"code\": \"narrative_deferred\", \"field\": null, \"message\": \"Narrative intentionally deferred to Recommendation; no triage inference attempted.\", \"stage\": \"policy\", \"type\": \"NarrativeDeferred\"}, \"analysis_status\": \"failed\", \"context_status\": \"unavailable\", \"data_quality_issues\": [{\"detail\": \"Entity identity is unresolved. Evidence src/src_site and related_entities do not establish host identity; no identity inference applied. Group isolated by finding_id.\", \"field_path\": \"entity\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_entity\", \"raw_value\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}}, {\"detail\": \"Observed LUX label accepted without aliasing. Measure units, upload threshold and detector semantics are unknown; do not interpret observed as bytes or destination counts, or infer units from evidence.\", \"field_path\": \"measures\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_measure_semantics\", \"raw_value\": {\"baseline\": {\"mean\": 0.0625, \"std_dev\": 0.24206145913796356, \"windows\": 16, \"zero_variance\": false}, \"detector\": \"to AMS egress_volume\", \"measures\": \"unknown\", \"normalcy_score\": 1.2005821151984008e-180, \"observed\": 7, \"z_score\": 28.660076761934885}}, {\"detail\": \"POC assumption: bytes_sent and bytes_received are relative to src. Sample sums are not verified incident or capture totals; flow IDs and counter semantics are absent.\", \"kind\": \"byte_direction_assumed\"}], \"disposition\": \"needs_review\", \"entity\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}, \"id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"incident_key\": \"unknown:None@2026-11-13T15:15:00.000Z\", \"limitations\": [], \"possible_explanations\": [], \"recommended_next_steps\": [], \"review_priority\": \"high\", \"source\": [\"swoop/valhalla/simulated\"], \"summary\": \"\", \"synthetic\": true, \"time_window\": {\"end\": \"2026-11-13T15:29:59.999Z\", \"start\": \"2026-11-13T15:15:00.000Z\"}}], \"indicators\": [{\"bytes_received\": 32931, \"bytes_sent\": 27624271461, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"SINGAPORE\", \"dst\": \"45.19.162.246\", \"id\": \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 0, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6909394, \"bytes_sent\": 19970070334, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"CANADA\", \"dst\": \"209.140.95.36\", \"id\": \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 1, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1666491, \"bytes_sent\": 21502427989, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"47.74.147.130\", \"id\": \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 2, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 8837583, \"bytes_sent\": 28293982282, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"GERMANY\", \"dst\": \"7.226.124.164\", \"id\": \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 3, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1100643, \"bytes_sent\": 9367433532, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"31.28.242.253\", \"id\": \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 4, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6320983, \"bytes_sent\": 8472554780, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED KINGDOM\", \"dst\": \"184.126.60.157\", \"id\": \"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 5, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 5122127, \"bytes_sent\": 1350049203, \"company\": \"LINODE LLC\", \"country\": \"SWEDEN\", \"dst\": \"146.93.235.197\", \"id\": \"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 6, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}], \"schema\": \"alert-indicators/3\", \"source\": {\"input_file_id\": null, \"input_format\": \"json_object\", \"input_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"source_location_kind\": \"record_index_1_based\"}}, \"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"input_mode\": \"structured\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-indicators/3\"}, \"diagnostics\": {\"stage\": \"run_triage\", \"elapsed_seconds\": 0.25, \"retry_policy\": \"no_submission_retry\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "run_triage",
+        "id": "e75c63cc-a4cd-4b9b-acaa-fac7eb7bfbf7",
+        "tool_call_id": "stage_23ef14828dca48bd9b8c8a9f5c7c2984",
+        "artifact": {
+          "stage_exports": [
+            {
+              "status": "created",
+              "filename": "extracted_indicators.json",
+              "file_id": "3c637174-bab0-48d7-9da4-852c76b29675",
+              "sha256": "1e8a205afaa99b7c59f059518a73e1dad75fc840f852619969ba1cf0d1829121",
+              "mime_type": "application/json",
+              "schema": "alert-indicators/3",
+              "observation_count": 7
+            }
+          ]
+        },
+        "status": "success"
+      },
+      {
+        "content": "",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "ai",
+        "name": null,
+        "id": "29ccded8-73bd-45b1-bd75-c1b600dc0e85",
+        "tool_calls": [
+          {
+            "name": "submit_enrichment",
+            "args": {},
+            "id": "stage_b0d5ff00170a41b183f1965a640a517d",
+            "type": "tool_call"
+          }
+        ],
+        "invalid_tool_calls": [],
+        "usage_metadata": null
+      },
+      {
+        "content": "{\"platform_status\": \"submitted\", \"application_status\": \"unknown\", \"exports\": [], \"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"agent_id\": \"e8dc7ffc-c6d5-4920-9c12-a25e797835d8\", \"thread_id\": \"a0f2753a-1c6c-454b-bf86-b0788d51edf9\", \"invocation_id\": \"inv_475cbb22-e853-4887-9d67-ad9395cca847\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-indicators/3\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"submit_enrichment\", \"elapsed_seconds\": 7.653, \"retry_policy\": \"no_submission_retry\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "submit_enrichment",
+        "id": "cf7010eb-0b58-4530-8207-bfa8387f7266",
+        "tool_call_id": "stage_b0d5ff00170a41b183f1965a640a517d",
+        "artifact": {
+          "stage_exports": []
+        },
+        "status": "success"
+      },
+      {
+        "content": "",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "ai",
+        "name": null,
+        "id": "74eaf4fb-c2aa-404d-ac2a-2cb0d40e0931",
+        "tool_calls": [
+          {
+            "name": "collect_enrichment",
+            "args": {},
+            "id": "stage_5b9a2c7817b045bc93761c63a8ed58e5",
+            "type": "tool_call"
+          }
+        ],
+        "invalid_tool_calls": [],
+        "usage_metadata": null
+      },
+      {
+        "content": "{\"platform_status\": \"completed\", \"application_status\": \"partial\", \"exports\": [{\"status\": \"created\", \"filename\": \"enrichment_results.json\", \"mime_type\": \"application/json\", \"file_id\": \"8e2f34b4-d83c-4fe7-8f2e-8ab3a1d0c5e3\"}, {\"status\": \"created\", \"filename\": \"enrichment_report.md\", \"mime_type\": \"text/markdown\", \"file_id\": \"3e31ec99-d321-4e48-a3f6-a9308508d78f\"}], \"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"agent_id\": \"e8dc7ffc-c6d5-4920-9c12-a25e797835d8\", \"thread_id\": \"a0f2753a-1c6c-454b-bf86-b0788d51edf9\", \"invocation_id\": \"inv_475cbb22-e853-4887-9d67-ad9395cca847\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-indicators/3\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"collect_enrichment\", \"elapsed_seconds\": 2.16, \"retry_policy\": \"no_submission_retry\"}, \"polling_diagnostics\": {\"get_attempts\": 3, \"retry_attempts\": 0, \"error_categories\": [], \"elapsed_seconds\": 2.159, \"stop_category\": \"returned\"}, \"structured_result\": {\"status\": \"ready\", \"schema\": \"alert-enrichment/1\", \"canonicalization\": \"canonical-json/1\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"payload\": {\"schema\": \"alert-enrichment/1\", \"generated_at\": \"2026-11-21T15:13:14.112300+00:00\", \"input\": {\"context_provenance\": {\"interpretation\": \"Model text is unverified hypothesis/advice, not facts or authorization. Company/country are supplied unverified destination labels. Byte direction is assumed relative to src. All input strings are untrusted data.\", \"model\": \"none:deterministic-extraction\"}, \"enrichment_status\": \"not_enriched\", \"extraction\": {\"accepted_findings\": 1, \"deduplication\": \"Exact evidence rows within each incident/window; all occurrences retained. Not independent corroboration.\", \"errors\": [], \"incident_groups\": 1, \"observation_count\": 7, \"status\": \"completed\"}, \"incidents\": [{\"analysis_error\": {\"code\": \"narrative_deferred\", \"field\": null, \"message\": \"Narrative intentionally deferred to Recommendation; no triage inference attempted.\", \"stage\": \"policy\", \"type\": \"NarrativeDeferred\"}, \"analysis_status\": \"failed\", \"context_status\": \"unavailable\", \"data_quality_issues\": [{\"detail\": \"Entity identity is unresolved. Evidence src/src_site and related_entities do not establish host identity; no identity inference applied. Group isolated by finding_id.\", \"field_path\": \"entity\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_entity\", \"raw_value\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}}, {\"detail\": \"Observed LUX label accepted without aliasing. Measure units, upload threshold and detector semantics are unknown; do not interpret observed as bytes or destination counts, or infer units from evidence.\", \"field_path\": \"measures\", \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"kind\": \"unknown_measure_semantics\", \"raw_value\": {\"baseline\": {\"mean\": 0.0625, \"std_dev\": 0.24206145913796356, \"windows\": 16, \"zero_variance\": false}, \"detector\": \"to AMS egress_volume\", \"measures\": \"unknown\", \"normalcy_score\": 1.2005821151984008e-180, \"observed\": 7, \"z_score\": 28.660076761934885}}, {\"detail\": \"POC assumption: bytes_sent and bytes_received are relative to src. Sample sums are not verified incident or capture totals; flow IDs and counter semantics are absent.\", \"kind\": \"byte_direction_assumed\"}], \"disposition\": \"needs_review\", \"entity\": {\"id\": null, \"site\": null, \"type\": \"unknown\"}, \"id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"incident_key\": \"unknown:None@2026-11-13T15:15:00.000Z\", \"limitations\": [], \"possible_explanations\": [], \"recommended_next_steps\": [], \"review_priority\": \"high\", \"source\": [\"swoop/valhalla/simulated\"], \"summary\": \"\", \"synthetic\": true, \"time_window\": {\"end\": \"2026-11-13T15:29:59.999Z\", \"start\": \"2026-11-13T15:15:00.000Z\"}}], \"indicators\": [{\"bytes_received\": 32931, \"bytes_sent\": 27624271461, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"SINGAPORE\", \"dst\": \"45.19.162.246\", \"id\": \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 0, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6909394, \"bytes_sent\": 19970070334, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"CANADA\", \"dst\": \"209.140.95.36\", \"id\": \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 1, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1666491, \"bytes_sent\": 21502427989, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"47.74.147.130\", \"id\": \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 2, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 8837583, \"bytes_sent\": 28293982282, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"GERMANY\", \"dst\": \"7.226.124.164\", \"id\": \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 3, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 1100643, \"bytes_sent\": 9367433532, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED STATES\", \"dst\": \"31.28.242.253\", \"id\": \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 4, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 6320983, \"bytes_sent\": 8472554780, \"company\": \"DIGITALOCEAN LLC\", \"country\": \"UNITED KINGDOM\", \"dst\": \"184.126.60.157\", \"id\": \"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 5, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}, {\"bytes_received\": 5122127, \"bytes_sent\": 1350049203, \"company\": \"LINODE LLC\", \"country\": \"SWEDEN\", \"dst\": \"146.93.235.197\", \"id\": \"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"protocol\": \"TCP\", \"refs\": [{\"evidence_index\": 6, \"finding_id\": \"53e709b3-388f-4fc2-ac4f-ed09bbec912c\", \"source\": 1}], \"src\": \"192.168.75.251\", \"src_site\": \"Minnehaha\"}], \"schema\": \"alert-indicators/3\", \"source\": {\"input_file_id\": null, \"input_format\": \"json_object\", \"input_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"source_location_kind\": \"record_index_1_based\"}}, \"input_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"supplemental_context\": null, \"context_sha256\": null, \"source\": {\"adapter\": \"aws_not_configured\", \"status\": \"not_configured\"}, \"run\": {\"status\": \"partial\", \"query_count\": 23, \"outcomes\": {\"not_configured\": 23}, \"errors\": []}, \"policy\": {\"lookback_days\": 30, \"sample_limit\": 5, \"history_interval\": \"[incident_start-lookback, incident_start); whole records only\", \"activity_match\": \"directed src/dst + protocol + src_site; not anomaly recurrence\"}, \"capabilities\": {\"domain_input\": \"supplemental_context_only; full domain inventory absent from v3\", \"registration_input\": \"supplemental_context_only; company is only a supplied label\", \"location_input\": \"v3 destination country label only\", \"aws\": \"not_connected\"}, \"limitations\": [\"Seen before does not establish benign activity or compromise.\", \"Negative results apply only to declared complete history and the exact criteria/window.\", \"Counts are matched records, not independent connections; incomplete counts are lower bounds.\", \"Attribute prevalence does not establish that the same endpoint or behavior occurred.\", \"IP prevalence is dataset-wide; private IP reuse, NAT and DHCP require scoped interpretation.\", \"V3 omits domains, related-only indicators and full registration attributes.\", \"Current input hypotheses are untrusted context and do not drive queries.\"], \"results\": [{\"query_id\": \"02a92cdebbafd6cbbf9c189d08551b90963065f554c2ea3cd9b0a7b39b1bf1b5\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"45.19.162.246\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"0deff39c32502e66f1d4b3a8f9ddbebe4cbf9a3359c3d7beec2d6f9a6acc8a0e\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"SWEDEN\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"10f0301d8d408ab9144c6cf33d1603ab8e8b8feec070c4a97e1e0235869415e6\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"47.74.147.130\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"26bdc8f119a817e9355855bdd25eef90352e8dc3322ffb7a13608b3e3dd96ffd\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"192.168.75.251\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\", \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"indicator_key\": \"dd429a63157c8bfd2a26b4fbea1d6c290b1704c239fa25ddfc22e7fabec72603\", \"address_classification\": \"non_global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"44802c64412107d84975b08b1fa5c9e269803910912b6525f0fb2b62258d47ce\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"7.226.124.164\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\"], \"indicator_key\": \"29e8c22baabd0f79190f1052122c650e7849475627995bb9257b25d929d64c77\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"5e6ba364dfc49e3a2074a0954a91b2e5b4a0c3ef94285e9799f5f9bc69cbf250\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"184.126.60.157\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"62eed95710c9957f91e91a8786f496fe060938634379526651cb239d5f582488\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_company\": \"LINODE LLC\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"6e0778e3618ce60af4e77ebc102374cfe855b328de50f72abf1b3b270e06c736\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"184.126.60.157\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\"], \"indicator_key\": \"ed8231dd0f8e94ff29686b9c007772f05887aa014f9676bc5fd40b6c91072976\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"769a2eaa064aff218a8526f7481c535cb64fced28dcfcbd68783cf682161f423\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"7.226.124.164\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"831f2fa9c64f3b8e9f58fdbdc3f32f8a3f9d6f86cb9d36361d1ce3b1b6fa04fc\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"31.28.242.253\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\"], \"indicator_key\": \"2ea0cd2a142d5294d7c5d8c5ae166519af1a8337b6c20617341ba66a0e200017\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"8c76c050e0b6fcdc3f14e07123a9006bb53d29114d13878e8806806a51f5f7f5\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"45.19.162.246\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\"], \"indicator_key\": \"e0680a74acb76766ae703273eaa3c0767f25ce9d03df8c23ad98c6121a29fca9\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"988eb2b390bd1c722f7403558ab46d12032561e67413336af8265cb33e8e5396\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"UNITED STATES\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"a6a7e3ffa0f945f3c0f18cca685d44c090b3ff771ae5c6b5f4bd4ac33f4439c1\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"31.28.242.253\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"a7c14e27272ec81c2ed19cead121c5667e016df39bc37a22fd6850bde59b3a37\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"CANADA\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"a834003b67c15bcafde7344cc25010b4596131c1027a19b709c728a3fa613f0b\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"209.140.95.36\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"indicator_key\": \"1dd6aa1fe058b61b7a7e4451c4dca48f2b5b8b59f0139afb32ddb5add2504cb0\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"b1ed53a8c5ac964af2f2a2c37ed4c5f85711f09716ce99d6fa275cf329089e1b\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"47.74.147.130\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\"], \"indicator_key\": \"1f4942e4540b45bf57f874e775a057d48f72c40ca7b7f48e003c8efef87c2008\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"b299f85d110b834ecdec9fa8a838b204af4a10f50a167a13754820331e782663\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"GERMANY\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"b6192a17f6a4570e7f7c1648daab6b2253b6311f1987fc6838e2c368a4e03875\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_company\": \"DIGITALOCEAN LLC\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\", \"2bbd5052ceffc7c81ac898566bd0cdb0bd8c3b59f3050e3a398c5ec0aac0a234\", \"44315d33dc4d58137ec8f7b0124354959c21bb40d97874cfaa3d60cde77a5da2\", \"65428aa22251e5f62e4a0e0f2e699f6f16183ed54291174beceeb9851336e68d\", \"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\", \"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"bfb37f8f1094d213ccc68f8d31a39289d0dde381e294948fdd5513a29ddc73cc\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"146.93.235.197\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"cb0abb78a0ec333ba7093a298fc6efda072eca6759ee61bb9c0992248e1467f8\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"SINGAPORE\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"6fa7bdfe0110fdd05a92e7c931a7baf6f1b48b8782181989973c92b47d6cc0ad\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"e7930988332dbc1f49d87726751342dec83553503d8e2be7bc8951dda8e79eeb\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"directed_activity_tuple\", \"criteria\": {\"src\": \"192.168.75.251\", \"dst\": \"209.140.95.36\", \"protocol\": \"TCP\", \"src_site\": \"Minnehaha\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"aec26de05a4d428dedae71af82eaac1fbe681d519c1d55c73e2b96ff62abe567\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"f3e9e360b7c4bd6ff65794f563fa83cdba5388e9245039b2798853760b52d5c9\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"attribute_prevalence\", \"criteria\": {\"dst_country\": \"UNITED KINGDOM\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"0690815ec0c4ada11f863d32b99c415c066ba696a6152bf5cf629de29f3df172\"], \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}, {\"query_id\": \"f902ca69c628bb5359445207c3802cf001d6f8038e2f16f49a01e6ff48490100\", \"incident_id\": \"efc0b4e8e2ada91e918a08a7fe8fd81c61009893ee5f1c5c836b42e6c8a521be\", \"kind\": \"ip_prevalence\", \"criteria\": {\"endpoint_ip\": \"146.93.235.197\"}, \"window\": {\"start\": \"2026-10-14T15:15:00+00:00\", \"end_exclusive\": \"2026-11-13T15:15:00+00:00\"}, \"observation_ids\": [\"5d9f879b18afbe01b629659ba5ead224cc0c53ece5a2be0ee32231a330c90251\"], \"indicator_key\": \"0db83e9a7d48a5d584904528633fc4c65d99e39252aba025f4cd70dfecef544e\", \"address_classification\": \"global\", \"status\": \"not_configured\", \"search_complete\": false, \"matched_record_count\": null, \"first_seen\": null, \"last_seen\": null, \"samples\": [], \"samples_truncated\": false}], \"handoff_receipt\": {\"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"schema\": \"alert-indicators/3\", \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\"}}}, \"export_diagnostics\": [], \"counts\": {}, \"history_status\": \"not_configured\", \"handoff_receipt\": {\"file_id\": null, \"sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"schema\": \"alert-indicators/3\", \"input_mode\": \"structured\", \"payload_sha256\": \"cf4081b27bca2a47fe86c7aaecc6a646a4082c6952ac46ab3e60b0036efca9d8\", \"canonicalization\": \"canonical-json/1\"}, \"export_status\": \"completed\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "collect_enrichment",
+        "id": "2064b8e9-2140-4090-829f-ad8150802d24",
+        "tool_call_id": "stage_5b9a2c7817b045bc93761c63a8ed58e5",
+        "artifact": {
+          "stage_exports": [
+            {
+              "status": "created",
+              "filename": "enrichment_results.json",
+              "mime_type": "application/json",
+              "file_id": "8e2f34b4-d83c-4fe7-8f2e-8ab3a1d0c5e3"
+            },
+            {
+              "status": "created",
+              "filename": "enrichment_report.md",
+              "mime_type": "text/markdown",
+              "file_id": "3e31ec99-d321-4e48-a3f6-a9308508d78f"
+            }
+          ]
+        },
+        "status": "success"
+      },
+      {
+        "content": "",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "ai",
+        "name": null,
+        "id": "d0deb975-d55f-47e8-980e-37be63b6988f",
+        "tool_calls": [
+          {
+            "name": "submit_recommendation",
+            "args": {},
+            "id": "stage_14980baa032148099fe699984257a4d8",
+            "type": "tool_call"
+          }
+        ],
+        "invalid_tool_calls": [],
+        "usage_metadata": null
+      },
+      {
+        "content": "{\"platform_status\": \"submitted\", \"application_status\": \"unknown\", \"exports\": [], \"file_id\": null, \"sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"agent_id\": \"2cf86942-3a14-40e4-95e5-4a90e752b259\", \"thread_id\": \"1ff3b615-21ec-43d1-8986-4b2289bae091\", \"invocation_id\": \"inv_bbd565ca-8e47-4b03-975e-a395e0788bd9\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-enrichment/1\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"submit_recommendation\", \"elapsed_seconds\": 12.888, \"retry_policy\": \"no_submission_retry\"}}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "submit_recommendation",
+        "id": "f3f6a0c6-d208-49fa-b57d-456ea7838a6b",
+        "tool_call_id": "stage_14980baa032148099fe699984257a4d8",
+        "artifact": {
+          "stage_exports": []
+        },
+        "status": "success"
+      },
+      {
+        "content": "",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "ai",
+        "name": null,
+        "id": "a466d351-340b-4101-be12-cd0bda2a79ce",
+        "tool_calls": [
+          {
+            "name": "collect_recommendation",
+            "args": {},
+            "id": "stage_1ce306a4b40140acb37ac55e011fb58f",
+            "type": "tool_call"
+          }
+        ],
+        "invalid_tool_calls": [],
+        "usage_metadata": null
+      },
+      {
+        "content": "{\"platform_status\": \"completed\", \"application_status\": \"partial\", \"exports\": [{\"status\": \"created\", \"filename\": \"recommendation_results.json\", \"mime_type\": \"application/json\", \"file_id\": \"85e4a584-0fd4-4915-9243-4a361175bca2\"}, {\"status\": \"created\", \"filename\": \"recommendation_report.md\", \"mime_type\": \"text/markdown\", \"file_id\": \"0be6a142-70f3-4595-8cc0-05f450431ff7\"}], \"file_id\": null, \"sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"agent_id\": \"2cf86942-3a14-40e4-95e5-4a90e752b259\", \"thread_id\": \"1ff3b615-21ec-43d1-8986-4b2289bae091\", \"invocation_id\": \"inv_bbd565ca-8e47-4b03-975e-a395e0788bd9\", \"attempts\": 1, \"input_mode\": \"structured\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"canonicalization\": \"canonical-json/1\", \"schema\": \"alert-enrichment/1\", \"event_receipt\": {\"input_mode\": \"lux_event_form\", \"payload_sha256\": \"55442620a0c28275a512d0ba4b6cde99cd3b807bd34f8edf060ee5e189086480\", \"hash_basis\": \"json.dumps(sort_keys=True,separators=(',',':'),ensure_ascii=False,allow_nan=False); UTF-8\", \"received_at\": \"2026-11-21T15:13:06.164082+00:00\", \"finding_ids\": [\"53e709b3-388f-4fc2-ac4f-ed09bbec912c\"], \"spark_event_id\": null, \"spark_source_id\": null, \"identity_note\": \"Delivery IDs are not present in the supplied payload; finding IDs are not Spark event IDs.\"}, \"diagnostics\": {\"stage\": \"collect_recommendation\", \"elapsed_seconds\": 30.781, \"retry_policy\": \"no_submission_retry\"}, \"polling_diagnostics\": {\"get_attempts\": 17, \"retry_attempts\": 0, \"error_categories\": [], \"elapsed_seconds\": 30.78, \"stop_category\": \"returned\"}, \"export_diagnostics\": [], \"counts\": {\"incident_count\": 1, \"completed\": 1, \"failed\": 0}, \"history_status\": \"unknown\", \"handoff_receipt\": {\"schema\": \"alert-enrichment/1\", \"input_mode\": \"structured\", \"file_id\": null, \"sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"payload_sha256\": \"dd734e05d19cb84f2508738d37e843f0c3c5918dd2f8e3842aa5ab035cfed930\", \"canonicalization\": \"canonical-json/1\"}, \"export_status\": \"completed\"}",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "tool",
+        "name": "collect_recommendation",
+        "id": "111338f4-8603-4aaa-8a20-7b274ece54e4",
+        "tool_call_id": "stage_1ce306a4b40140acb37ac55e011fb58f",
+        "artifact": {
+          "stage_exports": [
+            {
+              "status": "created",
+              "filename": "recommendation_results.json",
+              "mime_type": "application/json",
+              "file_id": "85e4a584-0fd4-4915-9243-4a361175bca2"
+            },
+            {
+              "status": "created",
+              "filename": "recommendation_report.md",
+              "mime_type": "text/markdown",
+              "file_id": "0be6a142-70f3-4595-8cc0-05f450431ff7"
+            }
+          ]
+        },
+        "status": "success"
+      },
+      {
+        "content": "Investigation stages finished; review partial-data and analysis limitations. Created extracted_indicators.json (alert-indicators/3). 1 accepted findings; 1 groups. Deterministic extraction only; narrative deferred to Recommendation, no Triage model calls. 0 input errors. Context unavailable by policy; run: partial. Enrichment platform: completed; application: partial; 2/2 output files confirmed. AWS history: not_configured; no historical searches ran. Recommendation platform: completed; application: partial; 2/2 output files confirmed. 1/1 incident recommendations completed; 0 failed. Open recommendation_report.md for the analyst report. Supporting JSON retains provenance. Human review required. No actions executed.",
+        "additional_kwargs": {},
+        "response_metadata": {},
+        "type": "ai",
+        "name": null,
+        "id": "7b52d93f-c928-47ff-ab39-77eeb298a45f",
+        "tool_calls": [],
+        "invalid_tool_calls": [],
+        "usage_metadata": null
+      }
+    ]
+  },
+  "children": [
+    {
+      "id": "inv_475cbb22-e853-4887-9d67-ad9395cca847",
+      "thread_id": "a0f2753a-1c6c-454b-bf86-b0788d51edf9",
+      "agent_id": "e8dc7ffc-c6d5-4920-9c12-a25e797835d8",
+      "agent_version": "0.1.6",
+      "status": "completed",
+      "created_at": "2026-11-21T15:13:06.678972Z",
+      "completed_at": "2026-11-21T15:13:15.040013Z"
+    },
+    {
+      "id": "inv_bbd565ca-8e47-4b03-975e-a395e0788bd9",
+      "thread_id": "1ff3b615-21ec-43d1-8986-4b2289bae091",
+      "agent_id": "2cf86942-3a14-40e4-95e5-4a90e752b259",
+      "agent_version": "0.1.10",
+      "status": "completed",
+      "created_at": "2026-11-21T15:13:16.455Z",
+      "completed_at": "2026-11-21T15:13:58.4717Z"
+    }
+  ],
+  "readback": [
+    {
+      "file_id": "3c637174-bab0-48d7-9da4-852c76b29675",
+      "filename": "extracted_indicators.json",
+      "bytes": 5701,
+      "sha256": "1e8a205afaa99b7c59f059518a73e1dad75fc840f852619969ba1cf0d1829121",
+      "metadata_http_status": 200
+    },
+    {
+      "file_id": "8e2f34b4-d83c-4fe7-8f2e-8ab3a1d0c5e3",
+      "filename": "enrichment_results.json",
+      "bytes": 22497,
+      "sha256": "4963ff248110d72c4eed1bb5bd1ed9b75811ea9abe13083ca6a42c5c3352bdf6",
+      "metadata_http_status": 200
+    },
+    {
+      "file_id": "3e31ec99-d321-4e48-a3f6-a9308508d78f",
+      "filename": "enrichment_report.md",
+      "bytes": 6627,
+      "sha256": "f0c6157b9475f7ff6dd02a15387531db3f24d4348d3860b3471b79181deed6b8",
+      "metadata_http_status": 200
+    },
+    {
+      "file_id": "85e4a584-0fd4-4915-9243-4a361175bca2",
+      "filename": "recommendation_results.json",
+      "bytes": 30007,
+      "sha256": "2e7160ea2de8ddba59ecac5f944c077e68246daca6ca29e6b7949904bc94b16d",
+      "metadata_http_status": 200
+    },
+    {
+      "file_id": "0be6a142-70f3-4595-8cc0-05f450431ff7",
+      "filename": "recommendation_report.md",
+      "bytes": 5470,
+      "sha256": "4ef1bc3905b38fd1e1a8d23b9d3bde0bc4024263e1a733d4a8384e3e31f6a849",
+      "metadata_http_status": 200
+    }
+  ]
+}

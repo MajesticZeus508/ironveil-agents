@@ -1,0 +1,122 @@
+{
+  "profile": "scalegov-dev",
+  "tenant_id": "69dfa4b844ff488d98b2674f",
+  "agent_id": "7f244b84-ff27-43b0-a629-99a76791373a",
+  "version": "0.1.32",
+  "publisher_checkout": "/private/var/folders/xd/9sp_z7ks5_g8lb484k2c5n9w0000gp/T/opencode/slingshot-builder-publish",
+  "status": "active",
+  "previous_source": "70f5149a-6bd9-4dd3-9aec-025823e448d6",
+  "previous_version": "0.1.31",
+  "archive_sha256": "4528665989b9d71e1f3a94c747aa86ddf8cbc3d4e8acdeb4f65db1b7b1030538",
+  "file_id": "a3b5ed91-890d-4feb-9d18-c04ba683ce7f",
+  "response": {
+    "agent_id": null,
+    "id": "7f244b84-ff27-43b0-a629-99a76791373a",
+    "version": "0.1.32",
+    "deployment_id": "4e15c86a-c082-4fc7-a308-8f08d120227d"
+  },
+  "result": {
+    "agent_id": "7f244b84-ff27-43b0-a629-99a76791373a",
+    "version": "0.1.32",
+    "file_id": "a3b5ed91-890d-4feb-9d18-c04ba683ce7f",
+    "display_name": "IronVeil Investigation \u2014 Start Here",
+    "waiting": false,
+    "unknowns": [
+      {
+        "subject": "working directory",
+        "detail": "the pod starts on this plugin's fixture/ directory"
+      },
+      {
+        "subject": "runtime",
+        "detail": "installed from the index as `sling-agent==0.1.0.dev6`, so the pod runs that release rather than this checkout. This checkout is 0.1.0, which is a different version"
+      },
+      {
+        "subject": "model",
+        "detail": "graph.py has no module-level MODEL = \"...\" string, so the catalog check could not run"
+      },
+      {
+        "subject": "security scan",
+        "detail": "could not run the platform's scan here (semgrep is not installed (uv tool install 'semgrep>=1.96.0')), so whether it will refuse this bundle is unknown. Install it with `uv tool install 'semgrep>=1.96.0'`"
+      }
+    ],
+    "next": "Publish returned immediately. Call builder_status with agent_id 7f244b84-ff27-43b0-a629-99a76791373a until the version is active, then builder_invoke to confirm it answers. Do not call wait_for_version \u2014 a ten-minute tool call burns the turn.",
+    "profile": "scalegov-dev",
+    "tenant_id": "69dfa4b844ff488d98b2674f"
+  },
+  "deployment": {
+    "version": "0.1.32",
+    "deployment_id": "4e15c86a-c082-4fc7-a308-8f08d120227d",
+    "deployment_status": {
+      "type": "active"
+    },
+    "is_latest": true,
+    "external_access": [
+      "platform-sgp-runtime-http-v8"
+    ],
+    "outbound_policy_pins": [
+      {
+        "name": "platform-sgp-runtime-http-v8",
+        "revision": 1,
+        "digest": "sha256:e009dfc274fe4fa535f77bcc4b9a5935c8837f2d76dafd2653920c271c2c158f"
+      },
+      {
+        "name": "platform-artifacts-runtime-http-v5",
+        "revision": 1,
+        "digest": "sha256:ca44ec9a2378a04a45da947b8622ea4e57e4fee35b9e3a2b5854df9da5da519e"
+      },
+      {
+        "name": "platform-litellm-runtime-tls-v1",
+        "revision": 1,
+        "digest": "sha256:2f88daa3d7eb7bb160e94416a3021b78041f310f6a2dd2b07fa43236bda5ca3b"
+      },
+      {
+        "name": "platform-otel-runtime-http-v1",
+        "revision": 1,
+        "digest": "sha256:4d963fb4de24d0a44434dff2d4e169b4b12c9cf4c9fc94c8c19e7bcb12d2cd5d"
+      },
+      {
+        "name": "mcpx-runtime-bound-authz-v10",
+        "revision": 1,
+        "digest": "sha256:f1e16d418a2689a0056340e88f1c4080583add097886a41969c9bc25c950c8e5"
+      },
+      {
+        "name": "platform-arp-sandbox-runtime-v9",
+        "revision": 1,
+        "digest": "sha256:6c3479116768507961bfacc8fc35557d1210abe1330c4fc05ad2d17c38cb0b54"
+      },
+      {
+        "name": "platform-spark-events-runtime-http-v3",
+        "revision": 1,
+        "digest": "sha256:f00c925fb45e2ccd9c87b6bfd47e6b9b0c86af8a5da4950c37f284ae4cccef0d"
+      }
+    ],
+    "source_code": {
+      "filename": "a3b5ed91-890d-4feb-9d18-c04ba683ce7f",
+      "backend_type": "sgp"
+    },
+    "image_digest": "sha256:b9ccdc338371b70326ad99123fa1c787902261e5aa0356d09d80cd37e0453de0",
+    "config_hash": "v1:sha256:780134705cbdb54358d6f7518a2da021b2d26721ad020eda72e409019e244c75",
+    "extra_routes": [
+      "/runs/stream",
+      "/threads",
+      "/runs",
+      "/info",
+      "/state",
+      "/graph"
+    ],
+    "metadata": {
+      "tags": [
+        "ps:donovan:chat"
+      ],
+      "maxFileSize": 1000000,
+      "maxFileCount": 1,
+      "requiresFileUpload": true,
+      "supportedFileTypes": [
+        "application/json",
+        "application/x-ndjson",
+        "text/plain"
+      ]
+    },
+    "inject_litellm_credentials": true
+  }
+}

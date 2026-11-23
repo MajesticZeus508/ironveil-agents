@@ -1,6 +1,6 @@
 # Documentation map and maintenance policy
 
-Updated 2026-11-18. Current documentation is separated from dated evidence without
+Updated 2026-11-22. Current documentation is separated from dated evidence without
 moving source, fixtures, receipts or published snapshots.
 
 ## Read in this order
@@ -10,7 +10,8 @@ moving source, fixtures, receipts or published snapshots.
 | Project status and roles | [Workspace README](../README.md) |
 | Run the entry / troubleshoot | [Operator runbook](../DEMO.md) |
 | Architecture, both handoffs and integrity | [WORKFLOW.md](WORKFLOW.md) |
-| Latest deployed test and storage diagnosis | [Diagnostic release](DIAGNOSTIC_RELEASE_2026_11_18.md) |
+| Latest Dev deployed test | [Nov 22 recheck](DEV_RECHECK_2026_11_22.md), [0.1.32 release/settings](DEV_HANDOFF_RELEASE_0_1_32.md) |
+| Retained staging storage diagnosis | [Diagnostic release](DIAGNOSTIC_RELEASE_2026_11_18.md) |
 | Test counts and historical benchmark comparison | [Evaluation](../EVALUATION.md) |
 | Version/source IDs and backup gaps | [AMS inventory](../AMS_INVENTORY.md) |
 | Triage schema / UI | [Indicator contract](INDICATOR_CONTRACT.md), [Donovan](DONOVAN.md) |
@@ -30,6 +31,12 @@ Read newer entries first. In particular, the Nov 17 ARP authentication blocker w
 resolved on an explicitly requested retry; the structured releases went active.
 Nov 18 diagnostics then identified missing sandbox SGP configuration. These are
 different failures. Older successful five-file runs do not prove current storage.
+
+Dev Nov 19 SGP v8 restored exports but exposed the separate typed-state handoff
+failure. Dev 0.1.32 repaired that boundary; Nov 21/22 automatic checks completed
+both handoffs and all five exports. This does not update the Nov 18 staging
+diagnosis. The permanent Slingshot publisher patch is retained locally and used
+for the Dev release; it is not merged upstream or installed globally.
 
 `STRUCTURED_ENRICHMENT_HANDOFF.md` is the historical caller implementation record;
 `SEQUENTIAL_HANDOFF.md` is the earlier file-based integration record. Their old

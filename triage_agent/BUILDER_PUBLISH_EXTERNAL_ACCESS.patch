@@ -1,0 +1,281 @@
+diff --git a/plugins/ams/README.md b/plugins/ams/README.md
+index e38ba28..c3aaddf 100644
+--- a/plugins/ams/README.md
++++ b/plugins/ams/README.md
+@@ -85,0 +86,9 @@ step exists because skipping it costs a failed deploy or a debugging session.
++   When adding a version, the tool reads the current published release before
++   uploading and preserves its display name, description, requested
++   `external_access` policies, `extra_routes`, LiteLLM injection, metadata and
++   environment settings. Pass `external_access` (for example
++   `["platform-sgp-runtime-http-v8"]`) to replace requested policies; `[]` clears
++   them. The same omit-versus-empty behavior applies to `extra_routes` and
++   `metadata`; an explicit injection `false` is respected. Platform-default
++   policies are never copied into requested attachments. Environment values are
++   not returned by the tool. A missing published baseline fails before upload.
+diff --git a/plugins/ams/manifest.json b/plugins/ams/manifest.json
+index 9f35904..9315d8a 100644
+--- a/plugins/ams/manifest.json
++++ b/plugins/ams/manifest.json
+@@ -246 +246 @@
+-              "description": "Display name for a new agent. Defaults to name."
++              "description": "Display name. Existing agents retain their name when omitted; new agents default to name."
+@@ -250 +250 @@
+-              "description": "What this agent is for."
++              "description": "What this agent is for. Existing description is preserved when omitted."
+@@ -258,0 +259,18 @@
++            },
++            "external_access": {
++              "type": "array",
++              "items": {"type": "string", "minLength": 1},
++              "description": "Requested outbound policy names. Omit to preserve the published release's explicit attachments. [] clears requested attachments; platform defaults are managed separately."
++            },
++            "extra_routes": {
++              "type": "array",
++              "items": {"type": "string", "minLength": 1},
++              "description": "Additional routes. Omit to preserve the published release's routes; [] explicitly clears them."
++            },
++            "inject_litellm_credentials": {
++              "type": "boolean",
++              "description": "Preserved from the published release when omitted; defaults true for new agents. False explicitly disables injection."
++            },
++            "metadata": {
++              "type": "object",
++              "description": "Replacement release metadata. Omit to preserve existing metadata; {} explicitly clears it."
+diff --git a/plugins/ams/plugin.py b/plugins/ams/plugin.py
+index c7daf7d..617676b 100644
+--- a/plugins/ams/plugin.py
++++ b/plugins/ams/plugin.py
+@@ -2382,0 +2383,38 @@ def run_check(args: dict[str, Any], ctx: ToolContext) -> dict[str, Any]:
++def _publish_settings(args: dict[str, Any], client: Any, agent_id: str | None) -> dict[str, Any]:
++    """Inherit release inputs before upload; never expose environment values.
++
++    Explicit empty collections and False override inherited settings. Copy only
++    requested policies, not resolved platform defaults or response-only fields.
++    """
++    settings: dict[str, Any] = {}
++    if agent_id:
++        current = client.request("GET", "agents", f"/v1/agents/{agent_id}")["body"]
++        version = current.get("version")
++        if not isinstance(version, str) or not version:
++            raise ValueError("existing agent has no published version to preserve")
++        baseline = client.version(agent_id, version)
++        for key in (
++            "external_access",
++            "extra_routes",
++            "inject_litellm_credentials",
++            "env_variables",
++            "metadata",
++        ):
++            if key in baseline and baseline[key] is not None:
++                settings[key] = baseline[key]
++        for key in ("display_name", "description"):
++            if key in current and current[key] is not None:
++                settings[key] = current[key]
++    for key in (
++        "display_name",
++        "description",
++        "external_access",
++        "extra_routes",
++        "inject_litellm_credentials",
++        "metadata",
++    ):
++        if key in args:
++            settings[key] = args[key]
++    return settings
++
++
+@@ -2393 +2431,12 @@ def run_publish(args: dict[str, Any], ctx: ToolContext) -> dict[str, Any]:
+-    display_name = args.get("display_name") or name or Path(archive_arg).stem
++    for key in ("external_access", "extra_routes"):
++        if key in args and (
++            not isinstance(args[key], list)
++            or any(not isinstance(value, str) or not value.strip() for value in args[key])
++        ):
++            raise ValueError(f"{key} must be a list of nonempty strings; [] explicitly clears it")
++    if "inject_litellm_credentials" in args and not isinstance(
++        args["inject_litellm_credentials"], bool
++    ):
++        raise ValueError("inject_litellm_credentials must be a boolean")
++    if "metadata" in args and not isinstance(args["metadata"], dict):
++        raise ValueError("metadata must be an object")
+@@ -2404,0 +2454 @@ def run_publish(args: dict[str, Any], ctx: ToolContext) -> dict[str, Any]:
++        settings = _publish_settings(args, client, str(agent_id) if agent_id else None)
+@@ -2450,3 +2500,3 @@ def run_publish(args: dict[str, Any], ctx: ToolContext) -> dict[str, Any]:
+-        file_id = client.upload_source(archive, filename=f"{version}-agent.zip")
+-        description = args.get("description") or (
+-            f"Exported from Slingshot: the {packed.report.agent_name} agent"
++        display_name = settings.pop("display_name", name or Path(archive_arg).stem)
++        description = settings.pop(
++            "description", f"Exported from Slingshot: the {packed.report.agent_name} agent"
+@@ -2453,0 +2504 @@ def run_publish(args: dict[str, Any], ctx: ToolContext) -> dict[str, Any]:
++        file_id = client.upload_source(archive, filename=f"{version}-agent.zip")
+@@ -2470,0 +2522 @@ def run_publish(args: dict[str, Any], ctx: ToolContext) -> dict[str, Any]:
++                    **settings,
+@@ -2478,0 +2531 @@ def run_publish(args: dict[str, Any], ctx: ToolContext) -> dict[str, Any]:
++                    **settings,
+diff --git a/src/sling/ams/__init__.py b/src/sling/ams/__init__.py
+index a240a98..2695711 100644
+--- a/src/sling/ams/__init__.py
++++ b/src/sling/ams/__init__.py
+@@ -1758,0 +1759,2 @@ class Client:
++        external_access: list[str] | None = None,
++        extra_routes: list[str] | None = None,
+@@ -1782,0 +1785,2 @@ class Client:
++                external_access=external_access,
++                extra_routes=extra_routes,
+@@ -1798,0 +1803,2 @@ class Client:
++        external_access: list[str] | None = None,
++        extra_routes: list[str] | None = None,
+@@ -1818,0 +1825,2 @@ class Client:
++                external_access=external_access,
++                extra_routes=extra_routes,
+@@ -1872,0 +1881,2 @@ def _publish_body(
++    external_access: list[str] | None = None,
++    extra_routes: list[str] | None = None,
+@@ -1890 +1900 @@ def _publish_body(
+-    if env_variables:
++    if env_variables is not None:
+@@ -1892 +1902 @@ def _publish_body(
+-    if metadata:
++    if metadata is not None:
+@@ -1893,0 +1904,4 @@ def _publish_body(
++    if external_access is not None:
++        body["external_access"] = list(external_access)
++    if extra_routes is not None:
++        body["extra_routes"] = list(extra_routes)
+diff --git a/tests/test_ams_client.py b/tests/test_ams_client.py
+index a947b44..0f27349 100644
+--- a/tests/test_ams_client.py
++++ b/tests/test_ams_client.py
+@@ -2368,0 +2369,34 @@ def test_omitted_metadata_is_absent_rather_than_null(monkeypatch):
++@pytest.mark.parametrize("existing", [False, True])
++@pytest.mark.parametrize("policies", [None, [], ["platform-sgp-runtime-http-v8"]])
++def test_publish_policy_and_route_omission_and_explicit_empty(monkeypatch, existing, policies):
++    monkeypatch.setenv("SPARK_API_KEY", "k")
++    seen = {}
++
++    def handler(request):
++        seen.update(json.loads(request.content))
++        return _ok({"id": AGENT_ID})
++
++    with _client(handler) as client:
++        kwargs = {
++            "display_name": "IronVeil",
++            "description": "",
++            "version": "0.2.0",
++            "file_id": "f",
++            "external_access": policies,
++            "extra_routes": [],
++            "metadata": {},
++            "inject_litellm_credentials": False,
++        }
++        if existing:
++            client.publish_version(AGENT_ID, **kwargs)
++        else:
++            client.create_agent(**kwargs)
++    if policies is None:
++        assert "external_access" not in seen
++    else:
++        assert seen["external_access"] == policies
++    assert seen["extra_routes"] == []
++    assert seen["metadata"] == {}
++    assert seen["inject_litellm_credentials"] is False
++
++
+diff --git a/tests/test_plugin_ams.py b/tests/test_plugin_ams.py
+index 8240e5f..cade9e2 100644
+--- a/tests/test_plugin_ams.py
++++ b/tests/test_plugin_ams.py
+@@ -1298,0 +1299,90 @@ def test_builder_publish_returns_immediately_without_waiting(
++def test_builder_publish_preserves_release_settings_and_explicit_overrides(
++    builder, ctx: ToolContext, tmp_path: Path, monkeypatch: pytest.MonkeyPatch
++) -> None:
++    monkeypatch.setattr(builder, "_load_config", lambda _ctx: Config())
++    monkeypatch.setattr(builder, "_wheel_published", lambda _dir: None)
++    baseline = {
++        "external_access": ["platform-sgp-runtime-http-v8"],
++        "extra_routes": ["/runs", "/threads"],
++        "inject_litellm_credentials": False,
++        "metadata": {"tags": ["ps:donovan:chat"]},
++        "env_variables": {"TEST_PRIVATE_VALUE": "never-return-this"},
++        "outbound_policies": [{"name": "default-policy"}],
++    }
++
++    class Existing(_FakeClient):
++        def request(self, method, service, path, **kwargs):
++            assert (method, service, path) == ("GET", "agents", f"/v1/agents/{AGENT_ID}")
++            return {
++                "body": {"version": "0.1.0", "display_name": "IronVeil", "description": "original"}
++            }
++
++        def version(self, agent_id, version):
++            assert (agent_id, version) == (AGENT_ID, "0.1.0")
++            return baseline
++
++        def publish_version(self, agent_id, **kwargs):
++            assert agent_id == AGENT_ID
++            self.created = kwargs
++            return {"agent_id": agent_id}
++
++    fake = Existing()
++    monkeypatch.setattr(builder, "_ams_client", lambda _ctx: (fake, Config()))
++    dest = tmp_path / "plugins" / "pod_agent"
++    builder.run_scaffold(
++        {"name": "pod_agent", "directory": str(dest), "model": SCALEGOV_MODEL}, ctx
++    )
++    result = builder.run_publish(
++        {"name": "pod_agent", "agent_id": AGENT_ID, "version": "0.1.1"}, ctx
++    )
++    assert fake.created["display_name"] == "IronVeil"
++    assert fake.created["description"] == "original"
++    for key in (
++        "external_access",
++        "extra_routes",
++        "inject_litellm_credentials",
++        "metadata",
++        "env_variables",
++    ):
++        assert fake.created[key] == baseline[key]
++    assert "outbound_policies" not in fake.created
++    assert "never-return-this" not in json.dumps(result)
++
++    builder.run_publish(
++        {
++            "name": "pod_agent",
++            "agent_id": AGENT_ID,
++            "version": "0.1.2",
++            "display_name": "changed",
++            "description": "",
++            "external_access": [],
++            "extra_routes": [],
++            "metadata": {},
++            "inject_litellm_credentials": True,
++        },
++        ctx,
++    )
++    assert fake.created["external_access"] == []
++    assert fake.created["extra_routes"] == []
++    assert fake.created["metadata"] == {}
++    assert fake.created["inject_litellm_credentials"] is True
++    assert fake.created["description"] == ""
++    assert fake.created["display_name"] == "changed"
++
++
++def test_builder_publish_baseline_failure_prevents_upload(builder, ctx, monkeypatch):
++    fake = _FakeClient()
++    monkeypatch.setattr(builder, "_load_config", lambda _ctx: Config())
++    monkeypatch.setattr(builder, "_ready_client", lambda _ctx: fake)
++    with pytest.raises(ValueError, match="no published version"):
++        builder.run_publish({"name": "pod_agent", "agent_id": AGENT_ID}, ctx)
++    assert fake.uploaded is None
++
++
++@pytest.mark.parametrize("value", [None, "policy", [1], [" "]])
++def test_builder_publish_refuses_invalid_policy_before_network(builder, ctx, monkeypatch, value):
++    monkeypatch.setattr(builder, "_ready_client", lambda _ctx: pytest.fail("unexpected network"))
++    with pytest.raises(ValueError, match="external_access"):
++        builder.run_publish({"name": "pod_agent", "external_access": value}, ctx)
++
++
+@@ -3100 +3189,0 @@ def test_builder_env_lets_the_server_fix_ams_first(
+-

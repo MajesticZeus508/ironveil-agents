@@ -6,22 +6,33 @@ and documentation live in its own directory.
 
 ## Start here
 
-**Dev update (2026-11-19):** IronVeil Triage **0.1.31**, Enrichment **0.1.6**,
-Recommendations **0.1.10** are published and freshly rechecked active/latest in
+**Latest verified Dev checkpoint (2026-11-22 UTC):** entry **0.1.32**,
+Enrichment **0.1.6**, Recommendations **0.1.10**, active/latest in tenant
+`69dfa4b844ff488d98b2674f`. A fresh automatic synthetic LUX replay completed all
+five stages, both structured handoffs, **1/1 analysis and 5/5 confirmed exports**
+in 53.055s. All file metadata and the Recommendation Markdown were readable.
+AWS history remains unconfigured, application partial; staging unchanged.
+[Latest verification](triage_agent/DEV_RECHECK_2026_11_22.md) ·
+[Nov 21 release and raw-byte acceptance](triage_agent/DEV_HANDOFF_RELEASE_0_1_32.md).
+The separate Slingshot publisher improvement is retained as a reviewed local patch;
+it is not merged upstream or shipped in the installed Slingshot app.
+
+**Earlier Dev checkpoint (2026-11-19):** IronVeil Triage **0.1.31**, Enrichment **0.1.6**,
+Recommendations **0.1.10** were published and checked active/latest in
 Dev tenant `69dfa4b844ff488d98b2674f`. Explicit platform-managed
 `platform-sgp-runtime-http-v8` access cleared the tested file-write blocker:
 Triage created one file and direct receiver tests created all four downstream
 exports, with confirmed attachments and metadata/readback evidence. **Automatic
-Dev orchestration is not fixed:** the LUX chain stopped before Enrichment with
+Dev orchestration was not fixed at that checkpoint:** the LUX chain stopped before Enrichment with
 `structured_handoff_unavailable`. Staging was not changed or freshly retested.
 See [Dev release](triage_agent/DEV_SGP_V8_RELEASE_2026_11_19.md),
 [Triage acceptance](triage_agent/DEV_SGP_V8_ACCEPTANCE_2026_11_19.md), and
 [downstream verification](triage_agent/DEV_DOWNSTREAM_WRITES_2026_11_19.md).
 
-**Open IronVeil Investigation — Start Here in Donovan staging and upload your
-findings.** It performs triage, calls Historical Enrichment, then calls
-Recommendations automatically. You do not need to run the supporting agents
-separately. Follow the [operator runbook](DEMO.md) for the upload and prompt.
+**Use IronVeil Investigation — Start Here as the entry point.** It performs
+triage, calls Historical Enrichment, then calls Recommendations automatically.
+The fresh acceptance above uses the Dev AMS API; Donovan UI acceptance was not
+retested. Follow the environment-specific [operator runbook](DEMO.md).
 
 **Proof of concept:** use approved synthetic data only. AWS history is not
 connected; human review is required and no response actions are executed.
@@ -93,9 +104,11 @@ Local source presence is not a fresh byte-for-byte AMS bundle verification.
   [Enrichment](enrichment_agent/README.md),
   [Recommendation](recommendation_agent/README.md).
 
-Latest diagnostic chain: both structured handoffs verified, **1/1 analysis**, no
+Historical Nov 18 staging diagnostic chain: both structured handoffs verified, **1/1 analysis**, no
 confirmed files; all three writes stopped at missing runtime SGP configuration.
-Latest full SDK suites: **151 passed, zero skips** (91/34/26).
+Nov 18 full SDK suites: **151 passed, zero skips** (91/34/26). After the typed-state
+fix, the Triage suite passed **94 tests, zero skips**, with network connections
+blocked; downstream standalone suites were not rerun for that fix.
 
 Historical five-run hosted evaluation (2026-11-11, older versions): all five chains reached every stage and
 returned five files each; **28/35 Recommendation analyses succeeded (80%)**.
