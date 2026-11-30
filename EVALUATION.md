@@ -1,6 +1,22 @@
 # Dev and staging test and evaluation summary
 
-## Latest Dev functional checks — 2026-11-21/22 UTC
+## V1 acceptance status — 2026-11-30
+
+**V1 complete pending the LUX permission fix and final acceptance tests.**
+The [closeout](V1_STATUS.md) records the Nov 25 Dev versions
+**0.1.39 / 0.1.8 / 0.1.13**, successful automatic ingestion and the exact
+file-lineage access blocker. Final downstream counts and export readback for
+that fresh service-account test remain unverified.
+
+The [Nov 24 Events recovery](triage_agent/LUX_RECOVERY_2026_11_24.md) separately
+confirmed one five-stage replay, both receipts, 1/1 analysis and five exports,
+without independent file readback. [Compact dashboard verification](triage_agent/DEV_COMPACT_DASHBOARD_0_1_37.md)
+recorded 102 Triage and 20 Recommendation tests passed, zero skips; browser
+acceptance remains pending. These do not replace the older seven-incident
+benchmark or establish future service-account artifact visibility. No hosted
+test or agent regression suite was run for this documentation-only closeout.
+
+## Earlier Dev functional checks — 2026-11-21/22 UTC
 
 Entry **0.1.32** → Enrichment **0.1.6** → Recommendations **0.1.10**.
 The typed-state fix preserves message objects rather than recursively dumping

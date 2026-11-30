@@ -13,7 +13,18 @@ release or changes to IDs, source bundles, discovery metadata or behavior.
 Former names in historical evidence are Network Investigation Demo,
 Historical Enrichment POC and Recommendation Agent POC, respectively.
 
-## Dev operation — verified 2026-11-22 UTC
+## V1 handoff — 2026-11-30
+
+**V1 complete pending the LUX permission fix and final acceptance tests.**
+Last recorded Dev versions are **0.1.39 / 0.1.8 / 0.1.13** (Nov 25), with
+the same agent IDs below. Automatic ingestion works; unreadable linked files
+block final investigation output verification for the connected viewer.
+Use the [V1 closeout](V1_STATUS.md) for platform handoff IDs and acceptance steps.
+Inspect existing runs after access repair before any deliberate replay. The
+Nov 24 Events mapping was corrected to the structured `lux_event` object form;
+this is recorded configuration, not a fresh rule/deployment recheck.
+
+## Earlier Dev operation — verified 2026-11-22 UTC
 
 Profile **scalegov-dev**, tenant **69dfa4b844ff488d98b2674f**. Use the existing
 **IronVeil Investigation — Start Here** entry agent
@@ -244,4 +255,5 @@ Historical two-stage and initial demo release evidence remains in
 [SEQUENTIAL_HANDOFF.md](triage_agent/SEQUENTIAL_HANDOFF.md),
 [RELIABILITY_WORK.md](triage_agent/RELIABILITY_WORK.md) and agent verification
 ledgers. Documentation cleanup does not publish, change source behavior, regenerate
-evidence outputs or create a Git commit.
+evidence outputs. The V1 documentation closeout is tracked separately in
+[HOUSEKEEPING.md](HOUSEKEEPING.md).

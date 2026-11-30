@@ -1,6 +1,17 @@
 # AMS staging inventory and local preservation
 
-## Dev checkpoint — 2026-11-22 UTC
+## V1 Dev checkpoint — recorded 2026-11-25 UTC
+
+Latest recorded active/latest versions: entry **0.1.39**, Enrichment **0.1.8**,
+Recommendations **0.1.13**, same Dev agent IDs below. Retained source bundles are
+respectively `a76e02f4-82ed-4144-8841-7c72f6a8eb28`,
+`ac7f2558-6581-408b-86e0-bf5f9fb1be55` and
+`2b34dedb-4ea4-42a2-8fdd-4e4589581013`.
+[Deployment IDs](triage_agent/DEV_REDEPLOY_0_1_39.md) · [V1 closeout](V1_STATUS.md).
+Final LUX acceptance is permission-blocked. No fresh live inventory or binary-safe
+bundle recovery is claimed by the Nov 30 documentation closeout.
+
+## Earlier Dev checkpoint — 2026-11-22 UTC
 
 The staging inventory below retains its own dates. Dev profile `scalegov-dev`,
 tenant `69dfa4b844ff488d98b2674f`, is separately verified:

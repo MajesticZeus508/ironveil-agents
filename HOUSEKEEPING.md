@@ -1,6 +1,24 @@
 # Documentation cleanup record
 
-## Current handoff — 2026-11-22
+## Current V1 closeout — 2026-11-30
+
+- Recorded **V1 complete pending the LUX permission fix and final acceptance
+  tests** in [V1_STATUS.md](V1_STATUS.md), with supported scope, exact platform
+  handoff IDs, source/version checkpoints and post-repair acceptance steps.
+- Reconciled the landing page, runbook, workflow, documentation map, Triage README,
+  evaluation and inventory with Nov 23–25 release and Events evidence.
+- Retained the compact dashboard, visualization, 0.1.39 deployment and LUX
+  recovery/replay ledgers. Fresh automatic-run permission evidence is explicitly
+  attributed to the earlier session; no fresh platform verification is claimed.
+- Existing implementation, tests, local fixtures and unrelated workspace work
+  remain outside this documentation commit. Historical snapshot/output bytes
+  are preserved. No hosted test, inference, publication or platform mutation.
+
+Validation: `python3 -B triage_agent/tests/check_documentation.py` checked **74
+Markdown documents, zero link/fence errors**; `git diff --check` passed. These
+checks do not certify external links, browser rendering or deployed behavior.
+
+## Historical handoff — 2026-11-22
 
 - Reconciled README, runbook, workflow, inventory, evaluation and documentation
   map with Dev 0.1.32 / 0.1.6 / 0.1.10 and the Nov 21/22 acceptance evidence.
@@ -87,7 +105,7 @@ output recovery work, with exact source IDs and operator pull commands:
 The available API tool does not save binary downloads; its lossy ZIP text cannot
 be used to restore source. No shell credential workaround was attempted.
 
-During this documentation pass: no publish, hotswap, agent restore, metadata/credential change, Git initialization
+During the historical documentation-only pass: no publish, hotswap, agent restore, metadata/credential change, Git initialization
 or commit. No new hosted model test, security scan, semantic-quality audit,
 Dev-environment verification or complete archival of all historical AMS versions.
 

@@ -6,7 +6,13 @@ and documentation live in its own directory.
 
 ## Start here
 
-**Latest verified Dev checkpoint (2026-11-22 UTC):** entry **0.1.32**,
+**V1 complete pending the LUX permission fix and final acceptance tests
+(2026-11-30).** Last recorded Dev versions: entry **0.1.39**, Enrichment
+**0.1.8**, Recommendations **0.1.13**, active/latest on Nov 25. Fresh automatic
+LUX ingestion was confirmed, but linked-file permissions blocked final output
+verification. [V1 closeout, exact blocker and acceptance steps](V1_STATUS.md).
+
+**Earlier verified Dev checkpoint (2026-11-22 UTC):** entry **0.1.32**,
 Enrichment **0.1.6**, Recommendations **0.1.10**, active/latest in tenant
 `69dfa4b844ff488d98b2674f`. A fresh automatic synthetic LUX replay completed all
 five stages, both structured handoffs, **1/1 analysis and 5/5 confirmed exports**

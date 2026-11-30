@@ -8,6 +8,11 @@ Recommendations automatically. It is not only a standalone triage agent.
 **Proof of concept:** approved synthetic data only; AWS history is unavailable,
 human review is required, and no response actions are executed.
 
+**V1 complete pending the LUX permission fix and final acceptance tests.**
+The Dev entry includes the [compact findings/actions dashboard](DEV_COMPACT_DASHBOARD_0_1_37.md).
+Browser acceptance and final automatic-run output verification remain pending.
+See the [V1 closeout](../V1_STATUS.md).
+
 Former staging display name: **Network Investigation Demo**. The 2026-11-12
 display-name/description update kept IDs, versions and source bundles unchanged.
 The `triage_agent/` directory name and historical release records are retained.
@@ -26,13 +31,18 @@ The agent does **not** establish compromise or take response actions.
 
 ## Current release
 
-**Dev, verified 2026-11-22 UTC:** entry **0.1.32**, Enrichment **0.1.6**,
+**Latest recorded Dev checkpoint (2026-11-25 UTC):** entry **0.1.39**, Enrichment
+**0.1.8**, Recommendations **0.1.13**, active/latest. Fresh LUX Events ingestion
+was verified; file-lineage permissions block final acceptance. See the
+[deployment record](DEV_REDEPLOY_0_1_39.md) and [closeout](../V1_STATUS.md).
+
+**Earlier Dev, verified 2026-11-22 UTC:** entry **0.1.32**, Enrichment **0.1.6**,
 Recommendations **0.1.10**, active/latest in tenant `69dfa4b844ff488d98b2674f`.
 Typed-state stage access is fixed; one fresh automatic synthetic LUX API replay
 completed both structured handoffs, 1/1 analysis and five confirmed exports.
 Explicit SGP v8 retained; AWS history unconfigured, application partial.
 [Latest check](DEV_RECHECK_2026_11_22.md) · [Release/settings](DEV_HANDOFF_RELEASE_0_1_32.md).
-Editable source is this Dev release; the retained staging table below is historical.
+The retained staging table below is historical; editable source targets Dev.
 
 **2026-11-18 checkpoint:** staging **Triage 0.1.30 / Enrichment 0.1.5 /
 Reporting 0.1.9**, active/latest. Both structured handoffs and 1/1 incident

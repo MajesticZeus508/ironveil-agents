@@ -1,5 +1,14 @@
 # Current IronVeil workflow and handoffs
 
+**V1 closeout (2026-11-30):** complete pending the LUX permission fix and final
+acceptance. Latest recorded Dev versions are **0.1.39 / 0.1.8 / 0.1.13** (Nov 25).
+Fresh automatic object ingestion is confirmed; linked-file lineage permissions
+block final output verification. [Status and acceptance](../V1_STATUS.md).
+The Events rule was corrected on Nov 24; see [recovery evidence](LUX_RECOVERY_2026_11_24.md).
+The compact dashboard reads the confirmed final Recommendation JSON solely for
+presentation, after the two structured handoffs. It adds no intermediate-file
+dependency. [Dashboard record](DEV_COMPACT_DASHBOARD_0_1_37.md).
+
 **Dev checkpoint (2026-11-22 UTC):** entry **0.1.32** fixes typed-state handoff
 retrieval. One automatic synthetic replay through Enrichment 0.1.6 and
 Recommendations 0.1.10 completed all five stages, both structured receipts,
@@ -67,7 +76,8 @@ No mixed file/form modes or parsing of pasted prose. Event serialization is
 sorted compact JSON with `ensure_ascii=False`, `allow_nan=False`, bounded to
 1,000,000 UTF-8 bytes. Its receipt hashes that serialization, **not original
 transport bytes**. This is distinct from the internal canonical encoding below.
-Agent-side support does not prove a live LUX Events rule is configured.
+Agent-side support alone does not prove a live LUX Events rule is configured;
+the separate Nov 24 recovery record documents the corrected Dev rule.
 
 Reviewed compatibility preserves exact unknown/null synthetic entity identity
 and opaque detector/measure/site/company labels. No source IP becomes an inferred

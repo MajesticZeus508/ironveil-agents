@@ -1,6 +1,6 @@
 # Documentation map and maintenance policy
 
-Updated 2026-11-22. Current documentation is separated from dated evidence without
+Updated 2026-11-30. Current documentation is separated from dated evidence without
 moving source, fixtures, receipts or published snapshots.
 
 ## Read in this order
@@ -8,9 +8,11 @@ moving source, fixtures, receipts or published snapshots.
 | Need | Authoritative starting point |
 |---|---|
 | Project status and roles | [Workspace README](../README.md) |
+| V1 milestone, permission blocker and final acceptance | [V1 closeout](../V1_STATUS.md) |
 | Run the entry / troubleshoot | [Operator runbook](../DEMO.md) |
 | Architecture, both handoffs and integrity | [WORKFLOW.md](WORKFLOW.md) |
-| Latest Dev deployed test | [Nov 22 recheck](DEV_RECHECK_2026_11_22.md), [0.1.32 release/settings](DEV_HANDOFF_RELEASE_0_1_32.md) |
+| Latest Dev checkpoint and Events evidence | [0.1.39 deployment](DEV_REDEPLOY_0_1_39.md), [Nov 24 recovery](LUX_RECOVERY_2026_11_24.md), [Nov 25 operator replay](LUX_REPLAY_2026_11_25.md); fresh automatic-run permissions in [V1 closeout](../V1_STATUS.md) |
+| Earlier raw-byte/readback acceptance | [Nov 22 recheck](DEV_RECHECK_2026_11_22.md), [0.1.32 release/settings](DEV_HANDOFF_RELEASE_0_1_32.md) |
 | Retained staging storage diagnosis | [Diagnostic release](DIAGNOSTIC_RELEASE_2026_11_18.md) |
 | Test counts and historical benchmark comparison | [Evaluation](../EVALUATION.md) |
 | Version/source IDs and backup gaps | [AMS inventory](../AMS_INVENTORY.md) |
