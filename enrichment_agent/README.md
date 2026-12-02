@@ -1,5 +1,25 @@
 # IronVeil Historical Enrichment — supporting agent
 
+**Dev checkpoint (2026-12-02): live IP querying verified on 0.1.10**, existing Dev
+agent `e8dc7ffc-c6d5-4920-9c12-a25e797835d8`. A live bounded query against
+`lux.SwoopEvents` returned **five matching records plus a truncation sentinel**
+for `192.168.56.126`, taken from a received LUX alert. An earlier synthetic-IP
+control returned zero matches. This is a connectivity/query check, **not complete
+historical coverage**. One
+input IP is queried, at most five references returned; no Mongo writes. Structured
+handoffs retained; both exports confirmed. Staging unchanged. See
+[implementation/release evidence](DEV_LUX_BASIC_QUERY_RELEASE.md). Older AWS and
+staging checkpoints below retain their original scope.
+
+A subsequent read-only session recorded **0.1.11 active/latest**, an automatic
+base-image rebuild using the same source bundle; no query was rerun on that rebuild.
+Destination-port/layered-history integration is **deferred pending dependencies**.
+Swoop application port means destination port; observed Mongo field
+`attributes.fields_APPLICATION_PORT` is a string. Swoop supplies no domains;
+source port and received-alert port transport remain unconfirmed. See the
+[saved direction/checklist](LUX_LAYERED_HISTORY_PLAN_2026_12_02.md).
+Tracked in [OLY-52](https://linear.app/scale-epd/issue/OLY-52).
+
 **2026-11-18 checkpoint: staging 0.1.5 active/latest.** Accepts exactly one
 managed file or explicit `triage_handoff` v3 object form. Returns a full
 canonical-hashed `structured_result`; the entry verifies and forwards it to
@@ -46,11 +66,14 @@ and [local backup gaps](../AMS_INVENTORY.md). No fresh source-bundle byte compar
 
 ## Returning to this project
 
-Start with **[S3_INTEGRATION.md](S3_INTEGRATION.md)**: session checkpoint, data-team
+For current MongoDB operation, start with
+**[DEV_LUX_BASIC_QUERY_RELEASE.md](DEV_LUX_BASIC_QUERY_RELEASE.md)**.
+The [layered-history checklist](LUX_LAYERED_HISTORY_PLAN_2026_12_02.md) describes
+future work, not deployed behavior. The earlier **[S3_INTEGRATION.md](S3_INTEGRATION.md)** provides the historical checkpoint, data-team
 intake checklist, schema/query decisions, precise implementation edit points,
 test/release gates and a copy/paste prompt for the next session.
-`AGENTS.md` records maintenance boundaries. No database schema or query language
-has been selected; the 323 prepared requests are logical criteria, not SQL or
+`AGENTS.md` records maintenance boundaries. No AWS database schema or query language
+has been selected; the 323 prepared AWS requests are logical criteria, not SQL or
 executed AWS queries. Automatic Triage → Enrichment → Recommendation handoffs
 are implemented by the entry agent; see [current runbook](../DEMO.md).
 

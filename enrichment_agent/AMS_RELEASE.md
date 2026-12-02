@@ -1,5 +1,24 @@
 # Historical Enrichment POC — AMS release
 
+## Dev MongoDB checkpoint — 2026-12-02
+
+Existing Dev Enrichment `e8dc7ffc-c6d5-4920-9c12-a25e797835d8` published
+**0.1.10** with bounded read-only IP querying through MCP server
+`6f669a60-a7df-41a0-b048-19b5b2a20930`, `lux.SwoopEvents` in lux-commercial.
+Positive direct receiver test returned five references and a sixth-match sentinel
+for an IP from a received LUX alert; both exports confirmed. Original structured
+input/receipt and full hashed result preserved. This is not a full-chain acceptance
+or complete historical search; legacy historical results remain not_configured.
+
+Subsequent read-only session recorded **0.1.11 active/latest**, automatic base
+rebuild from 0.1.10 with the same source `e1492454-204f-4c45-906c-5a9d23ad57c4`,
+deployment `b877e18b-ba40-46d2-bd77-9d485829ed90`. No query rerun or image-security
+attestation for that rebuild. Staging unchanged.
+
+[Release and live evidence](DEV_LUX_BASIC_QUERY_RELEASE.md) ·
+[Deferred integration checklist](LUX_LAYERED_HISTORY_PLAN_2026_12_02.md) ·
+[OLY-52](https://linear.app/scale-epd/issue/OLY-52).
+
 ## Current release checkpoint — 2026-11-18
 
 **IronVeil Historical Enrichment 0.1.5 active/latest**, source
